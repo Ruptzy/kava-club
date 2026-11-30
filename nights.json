@@ -3,6 +3,91 @@
  "updated": "2026-11-23",
  "nights": [
   {
+   "date": "2026-11-29",
+   "type": "social",
+   "title": "Champions crowned in the rain",
+   "title_es": "Campeones coronados bajo la lluvia",
+   "line": "Scott, Gabriel and Sam picked up their Season 10 prizes, the rain pushed us under the tiki, and the night ended in bughouse.",
+   "line_es": "Scott, Gabriel y Sam recogieron sus premios de la Temporada 10, la lluvia nos llevó bajo el tiki y la noche terminó con bughouse.",
+   "commentary": "Your Season 10 champions, in person. 🏆 Scott won Over 1400, Gabriel won Under 1400 and Sam won Under 1000, and on Sunday all three picked up their prizes in front of the chalkboard. Scott finished the season with 24 wins and one loss. Gabriel had to play the finale to qualify, showed up and won his bracket on the night. Sam took Under 1000 on a 50th club night. Congratulations, all three.\nThen the sky opened up. ☔ Rain on the patio, so we huddled under the tiki and made it work, boards scattered across every dry table we could find. A fantastic turnout for a wet Sunday, and nobody went home early.\nWelcome to the new faces. 👋 Kyle just moved to the area from Orlando, and Orlando's loss is our gain. A few more first-timers found a board and a game too. Every regular here started exactly like that: one Sunday, one board.\nUnder the tiki, Harold, Scott, Jenny, Gabriel, Joe and Anton went through a game from the World Championship move by move, arguing the plans and the moments where it turned. 🧠\nAnd we closed it out with three groups of bughouse. 🔁 Two boards per team, captured pieces passed across the table, chaos in the best way. What a fantastic night. 🌙\nTuesday is study night, back in Mastering Chess Defence. And Season 11 starts this Sunday, 6 December. Brackets are set on your first night, so come build your season from night one. 🚀",
+   "commentary_es": "Tus campeones de la Temporada 10, en persona. 🏆 Scott ganó Más de 1400, Gabriel ganó Menos de 1400 y Sam ganó Menos de 1000, y el domingo los tres recogieron sus premios frente a la pizarra. Scott terminó la temporada con 24 victorias y una sola derrota. Gabriel tenía que jugar la final para calificar, se presentó y ganó su grupo esa noche. Sam se llevó Menos de 1000 en su noche número 50 en el club. Felicidades a los tres.\nLuego se abrió el cielo. ☔ Lluvia en el patio, así que nos juntamos bajo el tiki y lo hicimos funcionar, con tableros repartidos en cada mesa seca que encontramos. Una gran asistencia para un domingo mojado, y nadie se fue temprano.\nBienvenidas a las caras nuevas. 👋 Kyle se acaba de mudar a la zona desde Orlando, y lo que pierde Orlando lo ganamos nosotros. Unos cuantos más vinieron por primera vez y encontraron tablero y partida. Cada habitual de aquí empezó justo así: un domingo, un tablero.\nBajo el tiki, Harold, Scott, Jenny, Gabriel, Joe y Anton repasaron jugada a jugada una partida del Campeonato Mundial, discutiendo los planes y los momentos en que cambió. 🧠\nY cerramos con tres grupos de bughouse. 🔁 Dos tableros por equipo, las piezas capturadas pasando de un lado a otro de la mesa, caos del bueno. Qué noche tan fantástica. 🌙\nEl martes es noche de estudio, de vuelta con Mastering Chess Defence. Y la Temporada 11 empieza este domingo, 6 de diciembre. Los grupos se fijan en tu primera noche, así que ven a construir tu temporada desde la primera. 🚀",
+   "photo": "img/nights/2026-11-29.jpg",
+   "whole": true,
+   "photo_alt": "Season 10 champions Gabriel, Scott and Sam holding up their prizes in front of the Kava Social chalkboard",
+   "photo_alt_es": "Los campeones de la Temporada 10, Gabriel, Scott y Sam, mostrando sus premios frente a la pizarra de Kava Social",
+   "gallery": [
+    {
+     "img": "img/nights/2026-11-29-2.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "Players at boards scattered under the thatched tiki roof on the Kava Social patio, purple light on a rainy night",
+     "alt_es": "Jugadores repartidos en tableros bajo el techo de paja del tiki en el patio de Kava Social, luz morada en una noche de lluvia",
+     "caption": "Rain outside, chess under the tiki.",
+     "caption_es": "Lluvia afuera, ajedrez bajo el tiki."
+    },
+    {
+     "img": "img/nights/2026-11-29-3.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "Every table under the tiki full of games, string lights overhead and the rain beyond the roof",
+     "alt_es": "Todas las mesas bajo el tiki llenas de partidas, luces colgadas arriba y la lluvia más allá del techo",
+     "caption": "Every dry table taken.",
+     "caption_es": "Todas las mesas secas ocupadas."
+    },
+    {
+     "img": "img/nights/2026-11-29-4.jpg",
+     "w": 1600,
+     "h": 1363,
+     "alt": "Two players over a middlegame on the patio, one with chin on clasped hands, thinking",
+     "alt_es": "Dos jugadores en pleno medio juego en el patio, uno con la barbilla sobre las manos, pensando",
+     "caption": "Chin on hands. Thinking it all the way through.",
+     "caption_es": "La barbilla en las manos. Pensándolo hasta el final."
+    },
+    {
+     "img": "img/nights/2026-11-29-5.jpg",
+     "w": 1600,
+     "h": 1102,
+     "alt": "Two players on the patio, one reaching across to make a move on a busy board",
+     "alt_es": "Dos jugadores en el patio, uno estirándose para mover en un tablero lleno",
+     "caption": "Move made. Your turn.",
+     "caption_es": "Jugada hecha. Te toca."
+    }
+   ],
+   "email": {
+    "lead": true,
+    "subject": "🏆 Scott, Gabriel and Sam collect their prizes",
+    "preheader": "Rain under the tiki, a World Championship game review, three rounds of bughouse, and Season 11 starts 6 December.",
+    "title": "Champions crowned in the rain",
+    "intro": "Rain on the patio, so we huddled under the tiki and made it work ☔ Fantastic turnout, new faces, and a big welcome to Kyle, new to the area from Orlando!",
+    "wins_emoji": "🏆",
+    "wins_label": "Your Season 10 champions",
+    "wins": [
+     [
+      "Over 1400 · $100",
+      "Scott",
+      "24 wins, one loss all season."
+     ],
+     [
+      "Under 1400 · $75",
+      "Gabriel",
+      "Played the finale he needed and won it."
+     ],
+     [
+      "Under 1000 · $50",
+      "Sam",
+      "Took it on a 50th club night."
+     ]
+    ],
+    "body": [
+     "🧠 Harold, Scott, Jenny, Gabriel, Joe and Anton went through a World Championship game move by move, then three groups of bughouse closed the night.",
+     "♟️ In case you missed it: we won our first chess.com club battle, 18 to 8 over Orlando. Every game is on the website with a replay.",
+     "🚀 Season 11 starts this Sunday, 6 December. Brackets are set on your first night, so come build your season from night one."
+    ],
+    "also": 1
+   },
+   "updated": "2026-11-30"
+  },
+  {
    "date": "2026-11-22",
    "type": "league",
    "played": 23,
