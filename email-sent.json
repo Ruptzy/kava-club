@@ -1,6 +1,6 @@
 {
  "_comment": "The last weekly email handed to Brevo. Written by build/send_email.py.",
- "confirmed": false,
+ "confirmed": true,
  "id": 19,
  "last": "weekly-2026-11-30",
  "mark": "fd37d8bc0b0315cf",
