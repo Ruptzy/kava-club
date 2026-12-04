@@ -1,7 +1,79 @@
 {
  "_comment": "One entry per club night, newest first. Written by the admin console (Post a night) or by hand. build/build_nights.py turns these into /nights/<date>/ pages, the archive, the RSS feed and the sitemap. 'line' is Harold's own sentence about the night; 'commentary' is the write-up of the numbers.",
- "updated": "2026-11-23",
+ "updated": "2026-12-04",
  "nights": [
+  {
+   "date": "2026-12-03",
+   "type": "adobe",
+   "title": "Puzzle after puzzle",
+   "title_es": "Problema tras problema",
+   "line": "Averbakh's tactics book at the Intermediate+ table, puzzle after puzzle, then sparring. Season 11 opens Sunday at 8 PM.",
+   "line_es": "El libro de táctica de Averbakh en la mesa Intermedio+, problema tras problema, y luego práctica. La Temporada 11 abre el domingo a las 8 PM.",
+   "commentary": "Puzzle night. 🧩 Thursday at Adobe Kava the Intermediate+ table kept working through Chess Tactics for Advanced Players by Grandmaster Yuri Averbakh, and this one was all reps: puzzle after puzzle, solved at the board, checked, argued over, solved again. That's how the patterns get burned in. 🧠\nThen the boards came out for sparring, and the ideas from the book got tested against real opponents. ⚔️\nTwo advanced nights this week, defence on Tuesday and tactics on Thursday. The table is sharp heading into the new season. 💪\nNow Season 11. 🏁 It starts this Sunday, 6 December, 8 PM, on the Kava Social patio. Season 10 is in the books with Scott, Gabriel and Sam as champions, and every board resets: new standings, new prize races, and brackets set on your first night of the season. To be in a prize race you need half the season's nights, so start on night one. 🚀\nCome early, bring a friend, bring your best. Let's go! 🔥",
+   "commentary_es": "Noche de problemas. 🧩 El jueves en Adobe Kava la mesa Intermedio+ siguió con Chess Tactics for Advanced Players del Gran Maestro Yuri Averbakh, y esta fue pura repetición: problema tras problema, resuelto en el tablero, comprobado, discutido y resuelto otra vez. Así se graban los patrones. 🧠\nLuego salieron los tableros para practicar, y las ideas del libro se pusieron a prueba contra rivales de verdad. ⚔️\nDos noches avanzadas esta semana, defensa el martes y táctica el jueves. La mesa llega afilada a la nueva temporada. 💪\nY ahora, la Temporada 11. 🏁 Empieza este domingo, 6 de diciembre, a las 8 PM, en el patio de Kava Social. La Temporada 10 ya terminó con Scott, Gabriel y Sam como campeones, y todo vuelve a cero: clasificación nueva, nuevas carreras por premio y grupos fijados en tu primera noche de la temporada. Para entrar en una carrera por premio necesitas la mitad de las noches de la temporada, así que empieza en la primera. 🚀\nLlega temprano, trae a un amigo, trae lo mejor de ti. ¡Vamos! 🔥",
+   "photo": "img/nights/2026-12-03.jpg",
+   "whole": true,
+   "photo_alt": "The Intermediate+ table at Adobe Kava smiling for the camera around their boards, the Nakamal mural behind them",
+   "photo_alt_es": "La mesa Intermedio+ en Adobe Kava sonriendo a la cámara alrededor de sus tableros, con el mural de Nakamal detrás",
+   "gallery": [
+    {
+     "img": "img/nights/2026-12-03-2.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "Players leaning over puzzles and games at Adobe Kava, lit by a lantern under purple light",
+     "alt_es": "Jugadores inclinados sobre problemas y partidas en Adobe Kava, iluminados por un farol bajo luz morada",
+     "caption": "Puzzle after puzzle.",
+     "caption_es": "Problema tras problema."
+    }
+   ],
+   "email": {
+    "subject": "🧩 Puzzle after puzzle at Adobe Kava",
+    "title": "Puzzle after puzzle",
+    "preheader": "Thursday's Intermediate+ night: Averbakh's tactics book, lots of puzzles, then sparring.",
+    "intro": "Thursday the Intermediate+ table worked through Averbakh's tactics book 🧩 puzzle after puzzle, then sparred it out over the board."
+   },
+   "updated": "2026-12-04"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "study",
+   "title": "Defence first, then Gukesh vs Sindarov",
+   "title_es": "Primero la defensa, luego Gukesh contra Sindarov",
+   "line": "Mastering Chess Defence and sparring, then Gukesh vs Sindarov move by move. Season 11 starts Sunday.",
+   "line_es": "Mastering Chess Defence y práctica, luego Gukesh contra Sindarov jugada por jugada. La Temporada 11 empieza el domingo.",
+   "commentary": "Advanced study night, back in the new book. 📚 Tuesday at Kava Social the study table went deeper into Mastering Chess Defence: seeing the threat before it lands, finding the move that holds, and staying calm in a worse position. Not glamorous, but it's the skill that turns lost games into draws and draws into wins. 🛡️\nThen we put it on the board and sparred it out, defending real positions against someone who wants the full point. ⚔️\nTo close the night we analyzed Gukesh vs Sindarov move by move: the plans, the choices, and the moment the game turned. 🧠\nSeason 11 starts this Sunday. 🚀 Sunday 6 December, 8 PM, on the Kava Social patio. Fresh season, fresh standings, and your bracket is set on your first night, so night one counts. Bring a friend, bring your best, let's go. 🔥",
+   "commentary_es": "Noche de estudio avanzado, de vuelta en el libro nuevo. 📚 El martes en Kava Social la mesa de estudio avanzó en Mastering Chess Defence: ver la amenaza antes de que llegue, encontrar la jugada que aguanta y mantener la calma en una posición peor. No es lo más vistoso, pero es lo que convierte partidas perdidas en tablas y tablas en victorias. 🛡️\nLuego lo llevamos al tablero y practicamos, defendiendo posiciones reales contra alguien que quiere el punto entero. ⚔️\nPara cerrar la noche analizamos Gukesh contra Sindarov jugada por jugada: los planes, las decisiones y el momento en que cambió la partida. 🧠\nLa Temporada 11 empieza este domingo. 🚀 Domingo 6 de diciembre, 8 PM, en el patio de Kava Social. Temporada nueva, clasificación nueva, y tu grupo se fija en tu primera noche, así que la primera noche cuenta. Trae a un amigo, trae lo mejor de ti, ¡vamos! 🔥",
+   "photo": "img/nights/2026-12-01.jpg",
+   "photo_alt": "Tuesday study night on the Kava Social patio: games in progress along the table while one player reads from the study book",
+   "photo_alt_es": "Noche de estudio del martes en el patio de Kava Social: partidas en juego a lo largo de la mesa mientras un jugador lee el libro de estudio",
+   "gallery": [
+    {
+     "img": "img/nights/2026-12-01-2.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "The Kava Social patio under purple light, players at boards around the tables and others looking on",
+     "alt_es": "El patio de Kava Social bajo luz morada, jugadores en los tableros y otros mirando",
+     "caption": "A full patio on a Tuesday.",
+     "caption_es": "Un patio lleno un martes."
+    },
+    {
+     "img": "img/nights/2026-12-01-3.jpg",
+     "w": 1600,
+     "h": 900,
+     "alt": "Two players at a long table of games, one reaching to make a move while the other thinks, chin on hand",
+     "alt_es": "Dos jugadores en una mesa larga de partidas, uno estirándose para mover mientras el otro piensa con la barbilla en la mano",
+     "caption": "Sparring: one attacks, one defends.",
+     "caption_es": "Práctica: uno ataca, otro defiende."
+    }
+   ],
+   "email": {
+    "subject": "🛡️ Defence, sparring and Gukesh vs Sindarov",
+    "title": "Defence first, then Gukesh vs Sindarov",
+    "preheader": "Tuesday's advanced study night: Mastering Chess Defence, sparring, and a top-level game move by move.",
+    "intro": "Tuesday the study table went deeper into Mastering Chess Defence 🛡️ then sparred it out and analyzed Gukesh vs Sindarov move by move."
+   },
+   "updated": "2026-12-04"
+  },
   {
    "date": "2026-11-29",
    "type": "social",
