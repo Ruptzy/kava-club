@@ -2,6 +2,24 @@
  "_comment": "Section champions by season, as the ladder crowns them (ladder.kavasocialchessclub.com). Copied here so the site builds without the ladder repo. Add a season when it ends. Seasons 1 to 7 were reconstructed from the club's game records. 'battles' is for club-against-club results: {date, title, result}.",
  "seasons": [
   {
+   "no": 10,
+   "years": "2026",
+   "champions": [
+    [
+     "Over 1400",
+     "Scott"
+    ],
+    [
+     "U1400",
+     "Gabriel"
+    ],
+    [
+     "U1000",
+     "Sam"
+    ]
+   ]
+  },
+  {
    "no": 9,
    "years": "2026",
    "champions": [

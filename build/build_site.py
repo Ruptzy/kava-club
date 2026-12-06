@@ -166,7 +166,9 @@ def hall(es):
                ''.join(rows), battles,
                t('Seasons 1 to 7 are reconstructed from the club\'s game records. Tap a season for its final standings.',
                  'Las temporadas 1 a 7 se reconstruyeron a partir de los registros de partidas del club. Toca una temporada para ver su tabla final.'),
-               t('Season 10 is being played now. Your name could be next.', 'La temporada 10 se está jugando ahora. Tu nombre puede ser el próximo.'),
+               # the season after the last one crowned: counted, so it cannot go stale
+               t('Season %d is being played now. Your name could be next.', 'La temporada %d se está jugando ahora. Tu nombre puede ser el próximo.')
+                 % (max(x['no'] for x in doc['seasons']) + 1),
                t('See this season\'s standings', 'Ver la tabla de esta temporada'),
                t('See the next league night', 'Ver la próxima noche de liga')))
 
