@@ -1,7 +1,339 @@
 {
  "_comment": "One entry per club night, newest first. Written by the admin console (Post a night) or by hand. build/build_nights.py turns these into /nights/<date>/ pages, the archive, the RSS feed and the sitemap. 'line' is Harold's own sentence about the night; 'commentary' is the write-up of the numbers.",
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "nights": [
+  {
+   "date": "2026-12-06",
+   "type": "league",
+   "played": 24,
+   "rounds": 5,
+   "season": 11,
+   "title": "Season 11 opens with thirteen upsets",
+   "title_es": "La Temporada 11 arranca con trece sorpresas",
+   "line": "Twenty-four players, the biggest league night since May 2023, and thirteen upsets. Sam and Stevo both took down Harold. Season 11 is ON!",
+   "line_es": "Veinticuatro jugadores, la noche de liga más grande desde mayo de 2023, y trece sorpresas. Sam y Stevo le ganaron a Harold. ¡La Temporada 11 está en marcha!",
+   "commentary": "Season 11 is OPEN, and it came in loud. 🚀 Twenty-four players on the patio, the biggest league night since May 2023, one more than the Season 10 finale and eight more than the night Season 10 opened. 55 games, five rounds, and thirteen upsets. Nobody's rating was safe.\nUpset of the night: Sam. ⚡ Last season's Under 1000 champion moved up to Under 1400 and walked straight into Harold, rated 543 higher, and won it at 4%. Then beat Brian O at 27% for good measure. New bracket, same Sam.\nThen there's Stevo. 🔥 Round one of the new season: Stevo over Harold at 5%. Round four: Stevo over Kyle at 12%. Two wins over players rated 500 or more above, 4 from 5, and a share of the top of Under 1400. Harold, the director, took two of the three biggest upsets of the night and still finished 3 from 5. Nobody gets a free night in this league. 😅\nAnton came out swinging too. 💥 Over Bob at 6% in round one, over Brione at 17% in the last round, 3 from 5 in a brand new bracket. Omar Cruz beat Brett at 14% and Brione at 27% on the way to 4 from 5, sharing the top of Under 1400 with Stevo.\nUnder 1000 was pure chaos. 🌪️ Jacob T. over Joe at 14% and the biggest climb of the night, +121. Arabella over Diego at 16%. Maddie over Joe at 20%. Vinny over Diego at 24%. Sean M. over Shawn A at 31%. Every one of them came to play.\nGabriel won Under 1400 last season and moved up to Over 1400. Night one up there: beat Joe, Jenny, Brione and Brett, and shared the top on 4. 👑 Bob lost round one to Anton, then won four straight, Gabriel included. Josh's only loss was to Kyle.\nWelcome to Peter, on a first league night, and to Kyle, new to the area from Orlando. 👋 Kyle's debut: three straight wins, over Sam, Brian O and Josh, before Stevo ended the run. Orlando, thank you.\nOn the night: Gabriel, Bob and Josh shared Over 1400 on 4, with Harold, Brett and Kyle on 3. Stevo and Omar Cruz shared Under 1400 on 4, with Brian O, Sam, Anton and Zack on 3. Maddie and Jacob T. shared Under 1000 on 2, with Vinny, Arabella and Sean M. on 2 with a bye. 📊\nBrackets are now locked for everyone who played. 🔒 Haven't played yet? Yours locks on your first night, and prizes need half the season's nights, so don't wait. Tuesday is study night, Thursday is Intermediate+ at Adobe Kava, Sunday 13 December is social, and league night two is Sunday 20 December. Season 11 is ON. ♟️",
+   "commentary_es": "La Temporada 11 está ABIERTA, y llegó con todo. 🚀 Veinticuatro jugadores en el patio, la noche de liga más grande desde mayo de 2023, uno más que en la final de la Temporada 10 y ocho más que la noche en que empezó la Temporada 10. 55 partidas, cinco rondas y trece sorpresas. Ninguna puntuación estuvo a salvo.\nLa sorpresa de la noche: Sam. ⚡ El campeón de Menos de 1000 de la temporada pasada subió a Menos de 1400 y se encontró de frente con Harold, 543 puntos por encima, y ganó con un 4%. Después le ganó a Brian O con un 27%, por si acaso. Bracket nuevo, el mismo Sam.\nY luego está Stevo. 🔥 Primera ronda de la nueva temporada: Stevo sobre Harold con un 5%. Cuarta ronda: Stevo sobre Kyle con un 12%. Dos victorias contra jugadores 500 puntos o más por encima, 4 de 5 y una parte de la cima de Menos de 1400. Harold, el director, se llevó dos de las tres sorpresas más grandes de la noche y aun así terminó 3 de 5. En esta liga nadie tiene una noche fácil. 😅\nAnton también salió con todo. 💥 Sobre Bob con un 6% en la primera ronda, sobre Brione con un 17% en la última, 3 de 5 en un bracket nuevo. Omar Cruz le ganó a Brett con un 14% y a Brione con un 27% camino a 4 de 5, compartiendo la cima de Menos de 1400 con Stevo.\nMenos de 1000 fue puro caos. 🌪️ Jacob T. sobre Joe con un 14% y la mayor subida de la noche, +121. Arabella sobre Diego con un 16%. Maddie sobre Joe con un 20%. Vinny sobre Diego con un 24%. Sean M. sobre Shawn A con un 31%. Todos vinieron a jugar.\nGabriel ganó Menos de 1400 la temporada pasada y subió a Más de 1400. Su primera noche allí: victorias sobre Joe, Jenny, Brione y Brett, y la cima compartida con 4. 👑 Bob perdió la primera ronda con Anton y luego ganó cuatro seguidas, Gabriel incluido. La única derrota de Josh fue contra Kyle.\nBienvenidos Peter, en su primera noche de liga, y Kyle, recién llegado a la zona desde Orlando. 👋 El debut de Kyle: tres victorias seguidas, sobre Sam, Brian O y Josh, hasta que Stevo cortó la racha. Orlando, gracias.\nEn la noche: Gabriel, Bob y Josh compartieron Más de 1400 con 4, con Harold, Brett y Kyle en 3. Stevo y Omar Cruz compartieron Menos de 1400 con 4, con Brian O, Sam, Anton y Zack en 3. Maddie y Jacob T. compartieron Menos de 1000 con 2, con Vinny, Arabella y Sean M. en 2 con un bye. 📊\nLos brackets ya están fijados para todos los que jugaron. 🔒 ¿Todavía no has jugado? El tuyo se fija en tu primera noche, y los premios piden la mitad de las noches de la temporada, así que no esperes. El martes es noche de estudio, el jueves la mesa Intermedio+ en Adobe Kava, el domingo 13 de diciembre es social y la segunda noche de liga es el domingo 20 de diciembre. La Temporada 11 está EN MARCHA. ♟️",
+   "photo": "img/nights/2026-12-06.jpg",
+   "whole": true,
+   "photo_alt": "Season 11 opener: the long league table on the Kava Social patio at night, players turned to smile at the camera, one giving a thumbs up",
+   "photo_alt_es": "Apertura de la Temporada 11: la mesa larga de la liga en el patio de Kava Social de noche, con los jugadores sonriendo a la cámara y uno levantando el pulgar",
+   "standings": [
+    {
+     "bracket": "Over 1400",
+     "bracket_es": "Más de 1400",
+     "rows": [
+      {
+       "name": "Gabriel",
+       "pts": 4,
+       "rec": "4-0-1",
+       "place": 1
+      },
+      {
+       "name": "Bob",
+       "pts": 4,
+       "rec": "4-0-1",
+       "place": 1
+      },
+      {
+       "name": "Josh",
+       "pts": 4,
+       "rec": "4-0-1",
+       "place": 1
+      },
+      {
+       "name": "Harold",
+       "pts": 3,
+       "rec": "3-0-2",
+       "place": 4
+      },
+      {
+       "name": "Brett",
+       "pts": 3,
+       "rec": "3-0-2",
+       "place": 4
+      },
+      {
+       "name": "Kyle",
+       "pts": 3,
+       "rec": "3-0-1",
+       "place": 4,
+       "note": "first league night"
+      }
+     ]
+    },
+    {
+     "bracket": "Under 1400",
+     "bracket_es": "Menos de 1400",
+     "rows": [
+      {
+       "name": "Stevo",
+       "pts": 4,
+       "rec": "4-0-1",
+       "place": 1
+      },
+      {
+       "name": "Omar Cruz",
+       "pts": 4,
+       "rec": "4-0-1",
+       "place": 1
+      },
+      {
+       "name": "Brian O",
+       "pts": 3,
+       "rec": "3-0-2",
+       "place": 3
+      },
+      {
+       "name": "Sam",
+       "pts": 3,
+       "rec": "3-0-2",
+       "place": 3
+      },
+      {
+       "name": "Anton",
+       "pts": 3,
+       "rec": "3-0-2",
+       "place": 3
+      },
+      {
+       "name": "Zack",
+       "pts": 3,
+       "rec": "3-0-2",
+       "place": 3
+      },
+      {
+       "name": "Brione",
+       "pts": 2,
+       "rec": "2-0-3",
+       "place": 7
+      },
+      {
+       "name": "Jenny",
+       "pts": 2,
+       "rec": "2-0-3",
+       "place": 7
+      },
+      {
+       "name": "Joe",
+       "pts": 1,
+       "rec": "1-0-4",
+       "place": 9
+      }
+     ]
+    },
+    {
+     "bracket": "Under 1000",
+     "bracket_es": "Menos de 1000",
+     "rows": [
+      {
+       "name": "Maddie",
+       "pts": 2,
+       "rec": "2-0-3",
+       "place": 1
+      },
+      {
+       "name": "Jacob T.",
+       "pts": 2,
+       "rec": "2-0-3",
+       "place": 1
+      },
+      {
+       "name": "Vinny",
+       "pts": 2,
+       "rec": "1-0-3",
+       "place": 3,
+       "note": "plus a bye"
+      },
+      {
+       "name": "Arabella",
+       "pts": 2,
+       "rec": "1-0-3",
+       "place": 3,
+       "note": "plus a bye"
+      },
+      {
+       "name": "Sean M.",
+       "pts": 2,
+       "rec": "1-0-3",
+       "place": 3,
+       "note": "plus a bye"
+      },
+      {
+       "name": "Diego",
+       "pts": 1,
+       "rec": "1-0-4",
+       "place": 6
+      },
+      {
+       "name": "Shawn A",
+       "pts": 1,
+       "rec": "1-0-3",
+       "place": 6
+      },
+      {
+       "name": "Peter",
+       "pts": 0,
+       "rec": "0-0-3",
+       "place": 8,
+       "note": "first league night"
+      },
+      {
+       "name": "Daniel",
+       "pts": 0,
+       "rec": "0-0-2",
+       "place": 8
+      }
+     ]
+    }
+   ],
+   "upsets": [
+    [
+     "Sam",
+     "Harold",
+     "4%"
+    ],
+    [
+     "Stevo",
+     "Harold",
+     "5%"
+    ],
+    [
+     "Anton",
+     "Bob",
+     "6%"
+    ],
+    [
+     "Stevo",
+     "Kyle",
+     "12%"
+    ],
+    [
+     "Omar Cruz",
+     "Brett",
+     "14%"
+    ],
+    [
+     "Jacob T.",
+     "Joe",
+     "14%"
+    ],
+    [
+     "Arabella",
+     "Diego",
+     "16%"
+    ],
+    [
+     "Anton",
+     "Brione",
+     "17%"
+    ],
+    [
+     "Maddie",
+     "Joe",
+     "20%"
+    ],
+    [
+     "Vinny",
+     "Diego",
+     "24%"
+    ],
+    [
+     "Omar Cruz",
+     "Brione",
+     "27%"
+    ],
+    [
+     "Sam",
+     "Brian O",
+     "27%"
+    ],
+    [
+     "Sean M.",
+     "Shawn A",
+     "31%"
+    ]
+   ],
+   "gallery": [
+    {
+     "img": "img/nights/2026-12-06-2.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "The second long table on the Kava Social patio, wooden sets in front, players turned to the camera under candy-cane decorations",
+     "alt_es": "La segunda mesa larga en el patio de Kava Social, juegos de madera al frente, jugadores mirando a la cámara bajo adornos de bastones de caramelo",
+     "caption": "Two long tables. Twenty-four players. Season 11 is ON.",
+     "caption_es": "Dos mesas largas. Veinticuatro jugadores. La Temporada 11 está en marcha."
+    },
+    {
+     "img": "img/nights/2026-12-06-3.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "Boards from above along the bamboo fence, a tinsel candy cane on the wall, players deep in thought",
+     "alt_es": "Tableros desde arriba junto a la cerca de bambú, un bastón de caramelo de espumillón en la pared, jugadores concentrados",
+     "caption": "Holiday lights on, game faces on.",
+     "caption_es": "Luces navideñas encendidas, cara de partida puesta."
+    },
+    {
+     "img": "img/nights/2026-12-06-4.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "A wide view down the league tables, players laughing over a clock and boards, the club's own board in the corner",
+     "alt_es": "Vista amplia de las mesas de la liga, jugadores riéndose sobre un reloj y los tableros, con el tablero del club en la esquina",
+     "caption": "Rated games, still all smiles.",
+     "caption_es": "Partidas puntuadas, y aun así todo sonrisas."
+    },
+    {
+     "img": "img/nights/2026-12-06-5.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "The whole league table from above, every seat taken and every board mid-game under the purple lights",
+     "alt_es": "Toda la mesa de la liga desde arriba, cada asiento ocupado y cada tablero en plena partida bajo las luces moradas",
+     "caption": "Every seat taken, every board live.",
+     "caption_es": "Cada asiento ocupado, cada tablero en juego."
+    }
+   ],
+   "email": {
+    "lead": true,
+    "subject": "⚡ Sam and Stevo open Season 11 with upsets",
+    "preheader": "Twenty-four players, thirteen upsets, Gabriel shares the top of Over 1400, and Kyle wins three straight on debut.",
+    "title": "Season 11 opens with thirteen upsets",
+    "intro": "Season 11 is ON 🚀 Twenty-four players, the biggest league night since May 2023, and thirteen upsets. Welcome to Peter and Kyle!",
+    "wins_emoji": "⚡",
+    "wins_label": "Night one of Season 11",
+    "wins": [
+     [
+      "⚡ Upset of the night",
+      "Sam",
+      "Over Harold at 4%, then over Brian O."
+     ],
+     [
+      "🔥 Double giant-killer",
+      "Stevo",
+      "Over Harold at 5% and Kyle at 12%. 4 from 5."
+     ],
+     [
+      "Over 1400",
+      "Gabriel, Bob and Josh",
+      "Shared the night on 4."
+     ],
+     [
+      "Under 1400",
+      "Stevo and Omar Cruz",
+      "Shared the night on 4."
+     ],
+     [
+      "Under 1000",
+      "Maddie and Jacob T.",
+      "Shared the night, two wins each."
+     ]
+    ],
+    "body": [
+     "💥 More upsets: Anton over Bob at 6%, Omar Cruz over Brett at 14%, Jacob T. over Joe at 14% (+121), Arabella over Diego at 16%.",
+     "👑 Gabriel moved up after winning Under 1400 and shared the top of Over 1400 on night one. Kyle, new from Orlando, won three straight on debut.",
+     "📅 League night two is Sunday 20 December. Your bracket locks on your first night, and prizes need half the season's nights."
+    ]
+   }
+  },
   {
    "date": "2026-12-03",
    "type": "adobe",
