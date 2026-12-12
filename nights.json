@@ -45,16 +45,10 @@
     }
    ],
    "email": {
-    "lead": true,
-    "subject": "🏆 Amateur Team South: Kava needs you",
+    "subject": "🧩 Discovered attacks at Adobe Kava",
     "title": "Discovered attacks, and a new vocabulary",
-    "preheader": "Chapter 2 of Mastering Chess Defence, Averbakh's discovered attacks, tactics vocabulary on CoachMate, and a February team tournament.",
-    "intro": "Two study nights 📚 and big news: we're building teams for Amateur Team South in February, and we need players of every level!",
-    "body": [
-     "🏆 Amateur Team South is a USCF rated team tournament in February. Teams of four, every level welcome. Tell Harold or say it in Discord to get on a team.",
-     "📚 Tuesday: Mastering Chess Defence, chapter 2, Intermediate moves. Thursday: Averbakh's discovered attacks and tactics vocabulary drills on CoachMate.",
-     "📅 Sunday 13 December is social on the patio, and league night two is Sunday 20 December."
-    ]
+    "preheader": "Thursday's Intermediate+ night: Averbakh's discovered attacks, puzzles, and tactics vocabulary on CoachMate.",
+    "intro": "Thursday the Intermediate+ table worked through Averbakh's discovered attacks 🧩 then started drilling tactics vocabulary on CoachMate."
    },
    "updated": "2026-12-12"
   },
@@ -82,10 +76,16 @@
     }
    ],
    "email": {
-    "subject": "📚 Chapter 2: Intermediate moves",
+    "lead": true,
+    "subject": "🏆 Amateur Team South: Kava needs you",
     "title": "Chapter 2: Intermediate moves",
-    "preheader": "Tuesday's study night in Mastering Chess Defence, and Amateur Team South is coming in February.",
-    "intro": "Tuesday the study table worked through chapter 2 of Mastering Chess Defence, Intermediate moves 🛡️ with plenty of laughs along the way."
+    "preheader": "Chapter 2 of Mastering Chess Defence, Averbakh's discovered attacks, tactics vocabulary on CoachMate, and a February team tournament.",
+    "intro": "Two study nights 📚 and big news: we're building teams for Amateur Team South in February, and we need players of every level!",
+    "body": [
+     "🏆 Amateur Team South is a USCF rated team tournament in February. Teams of four, every level welcome. Tell Harold or say it in Discord to get on a team.",
+     "📚 Tuesday: Mastering Chess Defence, chapter 2, Intermediate moves. Thursday: Averbakh's discovered attacks and tactics vocabulary drills on CoachMate.",
+     "📅 Sunday 13 December is social on the patio, and league night two is Sunday 20 December."
+    ]
    },
    "updated": "2026-12-12"
   },
