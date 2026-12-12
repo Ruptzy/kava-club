@@ -1,7 +1,94 @@
 {
  "_comment": "One entry per club night, newest first. Written by the admin console (Post a night) or by hand. build/build_nights.py turns these into /nights/<date>/ pages, the archive, the RSS feed and the sitemap. 'line' is Harold's own sentence about the night; 'commentary' is the write-up of the numbers.",
- "updated": "2026-12-07",
+ "updated": "2026-12-12",
  "nights": [
+  {
+   "date": "2026-12-10",
+   "type": "adobe",
+   "title": "Discovered attacks, and a new vocabulary",
+   "title_es": "Ataques a la descubierta, y un vocabulario nuevo",
+   "line": "Averbakh's discovered attacks, puzzle by puzzle, and our first tactics vocabulary drills on CoachMate. Amateur Team South is coming in February!",
+   "line_es": "Los ataques a la descubierta de Averbakh, puzzle a puzzle, y los primeros ejercicios de vocabulario táctico en CoachMate. ¡El Amateur Team South llega en febrero!",
+   "commentary": "Intermediate+ night at Adobe Kava. 🧩 Back in Chess Tactics for Advanced Players by Grandmaster Yuri Averbakh, this time on discovered attacks: move one piece, unleash the one behind it, and two threats land at once. Example after example, then puzzle after puzzle for advanced tactical training. ⚡\nNew this week: tactics vocabulary. 🧠 We started drilling the words for tactical patterns on CoachMate, our own app at coachmatechess.com. Name a pattern and you spot it faster over the board.\nLanterns on the tables, football on the big screen, and nobody watching it. 🏈 Every eye was on the boards.\nAmateur Team South is coming in February. 🏆 A USCF rated team tournament, teams of four, and Kava Social wants teams at every level. First tournament or 1800, there's a board for you. Want in? Tell Harold or say it in Discord. Let's bring a squad. 🔥\nSunday 13 December is social on the patio, and league night two of Season 11 is Sunday 20 December. ♟️",
+   "commentary_es": "Noche Intermedio+ en Adobe Kava. 🧩 De vuelta con Chess Tactics for Advanced Players del Gran Maestro Yuri Averbakh, esta vez con los ataques a la descubierta: mueves una pieza, liberas la de detrás y caen dos amenazas a la vez. Ejemplo tras ejemplo, y luego puzzle tras puzzle de entrenamiento táctico avanzado. ⚡\nNovedad de esta semana: vocabulario táctico. 🧠 Empezamos a practicar los nombres de los patrones tácticos en CoachMate, nuestra propia app en coachmatechess.com. Si puedes nombrar un patrón, lo ves antes en el tablero.\nLinternas en las mesas, fútbol americano en la pantalla grande y nadie mirándolo. 🏈 Todas las miradas estaban en los tableros.\nEl Amateur Team South llega en febrero. 🏆 Un torneo por equipos con rating USCF, equipos de cuatro, y Kava Social quiere equipos de todos los niveles. Primer torneo o 1800, hay un tablero para ti. ¿Te apuntas? Díselo a Harold o escríbelo en Discord. Vamos a armar equipo. 🔥\nEl domingo 13 de diciembre es social en el patio, y la segunda noche de liga de la Temporada 11 es el domingo 20 de diciembre. ♟️",
+   "photo": "img/nights/2026-12-10.jpg",
+   "whole": true,
+   "photo_alt": "The Intermediate+ table at Adobe Kava by lantern light, players smiling at the camera over three boards and a chess book",
+   "photo_alt_es": "La mesa Intermedio+ en Adobe Kava a la luz de las linternas, jugadores sonriendo a la cámara sobre tres tableros y un libro de ajedrez",
+   "gallery": [
+    {
+     "img": "img/nights/2026-12-10-2.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "Players concentrating over boards under lantern light, a football game on the big screen behind them",
+     "alt_es": "Jugadores concentrados sobre los tableros a la luz de las linternas, con un partido de fútbol americano en la pantalla grande detrás",
+     "caption": "Football on the screen. Nobody watching.",
+     "caption_es": "Fútbol en la pantalla. Nadie mirando."
+    },
+    {
+     "img": "img/nights/2026-12-10-3.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "A player leaning in to make a move on a purple board while others think, chin in hand",
+     "alt_es": "Un jugador se inclina para mover en un tablero morado mientras otros piensan, con la barbilla en la mano",
+     "caption": "Move one piece, unleash the one behind it.",
+     "caption_es": "Mueve una pieza, libera la de detrás."
+    },
+    {
+     "img": "img/nights/2026-12-10-4.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "The whole table in the dark, faces lit only by the lanterns on the boards",
+     "alt_es": "Toda la mesa a oscuras, las caras iluminadas solo por las linternas sobre los tableros",
+     "caption": "Lantern light and long thinks.",
+     "caption_es": "Luz de linterna y largas pensadas."
+    }
+   ],
+   "email": {
+    "lead": true,
+    "subject": "🏆 Amateur Team South: Kava needs you",
+    "title": "Discovered attacks, and a new vocabulary",
+    "preheader": "Chapter 2 of Mastering Chess Defence, Averbakh's discovered attacks, tactics vocabulary on CoachMate, and a February team tournament.",
+    "intro": "Two study nights 📚 and big news: we're building teams for Amateur Team South in February, and we need players of every level!",
+    "body": [
+     "🏆 Amateur Team South is a USCF rated team tournament in February. Teams of four, every level welcome. Tell Harold or say it in Discord to get on a team.",
+     "📚 Tuesday: Mastering Chess Defence, chapter 2, Intermediate moves. Thursday: Averbakh's discovered attacks and tactics vocabulary drills on CoachMate.",
+     "📅 Sunday 13 December is social on the patio, and league night two is Sunday 20 December."
+    ]
+   },
+   "updated": "2026-12-12"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "study",
+   "title": "Chapter 2: Intermediate moves",
+   "title_es": "Capítulo 2: Jugadas intermedias",
+   "line": "Mastering Chess Defence, chapter 2: Intermediate moves. And Amateur Team South is coming in February. We need players of every level!",
+   "line_es": "Mastering Chess Defence, capítulo 2: Jugadas intermedias. Y el Amateur Team South llega en febrero. ¡Necesitamos jugadores de todos los niveles!",
+   "commentary": "Study night, chapter 2. 📚 Tuesday at Kava Social the study table kept moving through Johan Hellsten's Mastering Chess Defence, chapter 2: Intermediate moves. Before you recapture, before you retreat, stop and ask whether there's a stronger move in between. It's one of the best defensive weapons in chess, and one of the easiest to miss. 🛡️\nReal progress through the book, positions set up and argued over, and plenty of laughs along the way. 😂\nBig news: Amateur Team South. 🏆 In February we're taking Kava Social to the US Amateur Team South, a USCF rated team tournament. Teams of four, playing for the club, side by side. We need players of ALL levels: first tournament, Under 1000, Under 1400, Over 1400. If you've ever wanted to play a real rated event with friends on the boards next to you, this is the one. Want in? Tell Harold or say it in Discord. 🙋\nThursday is Intermediate+ at Adobe Kava, Sunday 13 December is social on the patio, and league night two is Sunday 20 December. ♟️",
+   "commentary_es": "Noche de estudio, capítulo 2. 📚 El martes en Kava Social la mesa de estudio siguió avanzando en Mastering Chess Defence de Johan Hellsten, capítulo 2: Jugadas intermedias. Antes de recapturar, antes de retirarte, para y pregúntate si hay una jugada más fuerte en medio. Es una de las mejores armas defensivas del ajedrez, y una de las más fáciles de pasar por alto. 🛡️\nAvance de verdad en el libro, posiciones montadas y discutidas, y muchas risas por el camino. 😂\nGran noticia: Amateur Team South. 🏆 En febrero llevamos a Kava Social al US Amateur Team South, un torneo por equipos con rating USCF. Equipos de cuatro, jugando por el club, codo con codo. Necesitamos jugadores de TODOS los niveles: primer torneo, Menos de 1000, Menos de 1400, Más de 1400. Si alguna vez quisiste jugar un torneo de verdad con amigos en los tableros de al lado, este es. ¿Te apuntas? Díselo a Harold o escríbelo en Discord. 🙋\nEl jueves toca Intermedio+ en Adobe Kava, el domingo 13 de diciembre es social en el patio y la segunda noche de liga es el domingo 20 de diciembre. ♟️",
+   "photo": "img/nights/2026-12-08.jpg",
+   "photo_alt": "Tuesday study night on the Kava Social patio: players around a board, one leaning back laughing, others smiling",
+   "photo_alt_es": "Noche de estudio del martes en el patio de Kava Social: jugadores alrededor de un tablero, uno echado hacia atrás riéndose y otros sonriendo",
+   "gallery": [
+    {
+     "img": "img/nights/2026-12-08-2.jpg",
+     "w": 1600,
+     "h": 900,
+     "alt": "A player reaching across to point at a position on the board, the study book open on the table, the tiki lights behind",
+     "alt_es": "Un jugador se estira para señalar una posición en el tablero, con el libro de estudio abierto en la mesa y las luces del tiki detrás",
+     "caption": "Wait. What about the move in between?",
+     "caption_es": "Espera. ¿Y la jugada intermedia?"
+    }
+   ],
+   "email": {
+    "subject": "📚 Chapter 2: Intermediate moves",
+    "title": "Chapter 2: Intermediate moves",
+    "preheader": "Tuesday's study night in Mastering Chess Defence, and Amateur Team South is coming in February.",
+    "intro": "Tuesday the study table worked through chapter 2 of Mastering Chess Defence, Intermediate moves 🛡️ with plenty of laughs along the way."
+   },
+   "updated": "2026-12-12"
+  },
   {
    "date": "2026-12-06",
    "type": "league",
