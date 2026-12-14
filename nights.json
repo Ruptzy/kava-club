@@ -3,6 +3,65 @@
  "updated": "2026-12-12",
  "nights": [
   {
+   "date": "2026-12-13",
+   "type": "social",
+   "title": "No rain checks, just checkmates",
+   "title_es": "Ni la tormenta nos para: solo jaque mate",
+   "line": "Thunder, rain and a tornado watch, and the Kava chess club still showed up. Early birds under the tiki, new faces, and poker to close the night.",
+   "line_es": "Truenos, lluvia y aviso de tornado, y el club de ajedrez de Kava igual se presentó. Madrugadores bajo el tiki, caras nuevas y póker para cerrar la noche.",
+   "commentary": "Rain, thunder and a tornado watch on the radar, and the Kava chess club still showed up. ⛈️ Safely, of course. We don't take rain checks, only checkmates.\nShout-out to our early birds, Brett and Jenny, who got there first and claimed the dry spots under the tiki. 🐦 Thanks to them, every board stayed dry while the storm rolled past.\nSocial Sunday, so anything goes: casual games, blitz and rematches, with the candy canes glowing along the fence. 🍭 A great turnout for a stormy night, and welcome to the new faces who braved the weather for their first Sunday at the boards. 👋\nWhen the chess wound down, a few stuck around, brought out a poker set and closed the night with a friendly game. 🃏\nTuesday is study night, back in Mastering Chess Defence, and Thursday is the Intermediate+ table at Adobe Kava. League night two of Season 11 is this Sunday, 20 December, and the forecast calls for a 100% chance of upsets. ⚡\nAmateur Team South is coming in February, and we're building teams at every level. Want in? Tell Harold or say it in Discord. 🏆",
+   "commentary_es": "Lluvia, truenos y aviso de tornado en el radar, y el club de ajedrez de Kava igual se presentó. ⛈️ Con cuidado, por supuesto. Aquí no se cancela por lluvia: solo se da jaque mate.\nUn saludo a nuestros madrugadores, Brett y Jenny, que llegaron primero y apartaron los sitios secos bajo el tiki. 🐦 Gracias a ellos, todos los tableros se mantuvieron secos mientras pasaba la tormenta.\nDomingo social, así que vale todo: partidas casuales, blitz y revanchas, con los bastones de caramelo brillando en la cerca. 🍭 Una gran asistencia para una noche de tormenta, y bienvenidas a las caras nuevas que desafiaron el clima en su primer domingo frente al tablero. 👋\nCuando el ajedrez fue terminando, algunos se quedaron, sacaron un juego de póker y cerraron la noche con una partida amistosa. 🃏\nEl martes es noche de estudio, de vuelta con Mastering Chess Defence, y el jueves es la mesa Intermedio+ en Adobe Kava. La segunda noche de liga de la Temporada 11 es este domingo, 20 de diciembre, y el pronóstico anuncia un 100% de probabilidad de sorpresas. ⚡\nEl Amateur Team South llega en febrero, y estamos armando equipos de todos los niveles. ¿Te apuntas? Díselo a Harold o escríbelo en Discord. 🏆",
+   "photo": "img/nights/2026-12-13.jpg",
+   "whole": true,
+   "photo_alt": "The back patio at Kava Social on a rainy night, players at rows of chess boards under the tiki roof, candy cane lights glowing along the bamboo fence",
+   "photo_alt_es": "El patio de atrás de Kava Social en una noche de lluvia, jugadores en filas de tableros bajo el techo de tiki, con bastones de caramelo iluminados en la cerca de bambú",
+   "gallery": [
+    {
+     "img": "img/nights/2026-12-13-2.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "Two players smiling over a board at the end of a long table of games under the tiki",
+     "alt_es": "Dos jugadores sonriendo sobre un tablero al final de una mesa larga de partidas bajo el tiki",
+     "caption": "Grins all the way down the table.",
+     "caption_es": "Sonrisas de punta a punta de la mesa."
+    },
+    {
+     "img": "img/nights/2026-12-13-3.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "Players at tables beside the candy cane lights on the bamboo fence, a spectator watching with a chess book in their lap",
+     "alt_es": "Jugadores en mesas junto a los bastones de caramelo iluminados en la cerca de bambú, con alguien mirando con un libro de ajedrez en el regazo",
+     "caption": "Dry seats, warm lights.",
+     "caption_es": "Sitios secos, luces cálidas."
+    },
+    {
+     "img": "img/nights/2026-12-13-4.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "A player holding their head in both hands over a sharp position while the opponent reaches across to move",
+     "alt_es": "Un jugador con la cabeza entre las manos ante una posición complicada mientras su rival estira el brazo para mover",
+     "caption": "Thunder outside. Storm on the board.",
+     "caption_es": "Truenos afuera. Tormenta en el tablero."
+    },
+    {
+     "img": "img/nights/2026-12-13-5.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "Two players deep in thought over a board with a clock running, a spectator watching close by",
+     "alt_es": "Dos jugadores muy concentrados sobre un tablero con el reloj en marcha, con alguien mirando de cerca",
+     "caption": "Calm faces, ticking clock.",
+     "caption_es": "Caras serenas, reloj corriendo."
+    }
+   ],
+   "email": {
+    "subject": "⛈️ No rain checks, just checkmates",
+    "title": "No rain checks, just checkmates",
+    "preheader": "Thunder and a tornado watch on Sunday, and the club still showed up: early birds under the tiki, new faces and a friendly poker game.",
+    "intro": "Rain, thunder and a tornado watch, and the club still showed up ⛈️ Brett and Jenny got there early and saved us the dry spots under the tiki."
+   },
+   "updated": "2026-12-14"
+  },
+  {
    "date": "2026-12-10",
    "type": "adobe",
    "title": "Discovered attacks, and a new vocabulary",
