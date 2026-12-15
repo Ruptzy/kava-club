@@ -90,6 +90,15 @@ if os.path.exists(os.path.join(LG, 'promo-720.mp4')):
 else:
     M['VIDEO_SMALL'] = 'media/promo.mp4'
 
+# the 2026 year in review: a vertical video (media/recap-2026.mp4), announced at the top of the home page.
+# Cover = its title card (build/src-art/recap-2026-cover.jpg), saved as is: it's designed art, not a photo to grade.
+_rc = Image.open(os.path.join(HERE, 'src-art', 'recap-2026-cover.jpg')).convert('RGB')
+for _w, _name, _q in ((720, 'recap-2026-poster.jpg', 82), (240, 'recap-2026-thumb.jpg', 84)):
+    _im = _rc.resize((_w, round(_rc.height * _w / _rc.width)), Image.LANCZOS)
+    _im.save(os.path.join(OUT, 'img', _name), 'JPEG', quality=_q, optimize=True, progressive=True)
+    webp.emit(_im, os.path.join(OUT, 'img', _name))
+M['RECAPPOSTER'], M['RECAPTHUMB'], M['RECAPVIDEO'] = 'img/recap-2026-poster.jpg', 'img/recap-2026-thumb.jpg', 'media/recap-2026.mp4'
+
 # gallery: ordered by colour so neighbours sit together: Kava's purple and pink nights first, then warm tiki and gold rooms,
 # then daylight tournaments, then the black-and-whites. Nothing is dropped; a reorder only changes the order.
 LEAD = ['bodie.png', 'Kava social squad 2.png', 'kava chess night pic.png', 'Kava social night 1.jpg', 'IMG_1023.jpg', 'chrome_E9Ajt8XCgX.png', 'Group pictures.png', 'cade chess pic.png', 'stevo harold pics.png', 'Brian chess.jpg', 'that boi chess.png', 'IMG_1050.jpg', 'chess pic 2.png', 'chess kava cup.png', 'stevo wham.png', 'kava chess pic.png', 'kava winners.png', 'Kava social group 3.png', 'Kava social squad 1.png', 'Kava social group 2.png', 'IMG_1782.jpg', 'Kava social chess group 1.png', 'de584ff4-615b-411f-8875-7e090e25171d.jpg', 'IMG_3146.jpg', 'chrome_9G64Pix9uk.png', 'IMG_3826.jpg', 'Tournament Harold.jpg', 'Private chess lesson beginner.jpg', 'IMG_2081.jpg', 'kava social club.jpg', 'kava patio pic.png', 'Chess club night 2.jpg', 'IMG_9928.jpg', 'Chess club day 1.jpg', 'Chess club day 2.jpg', 'chrome_kBB8ZbYGYO.png', 'IMG_0777.jpg', 'IMG_0754.jpg', 'Kava social tourney 1.jpg', 'chrome_tZk5okpuL9.png', 'chrome_VrsoTxVSPa.png', 'IMG_5744.jpg', 'IMG_20250722_095938_329.jpg', 'IMG_0802.jpg', 'kava patio pics.png', 'IMG_5756_1.jpg', 'IMG_0759.jpg', 'chrome_UcVOKRsgRZ.png', 'chess girls.jpg', 'vegas 2025.png', 'benji smile chess.png', '30 bday.jpg', 'chess club orlando.png', 'IMG_9764.jpg', 'kava vs orlando 4.png', 'Taylor chess.jpg', '20250126_132650.jpg', '20250126_145627.jpg', '20250126_155238.jpg', '20250126_160635.jpg', 'maddie chess.webp', 'chrome_6DdiixDQtF.png', 'DSC03940.jpg', 'IMG_20250722_095938_496.jpg']
@@ -109,12 +118,33 @@ for folder in sorted(alts):
         if hsh in seen: continue
         seen.add(hsh); tiles.append((f, p, alts[folder][0], alts[folder][1], hsh[:6]))
 tiles.sort(key=lambda t: rank(t[0]))
+
+# Battle for the Bay 2 leads the gallery: the best of Ava Grace's photos, players and groups first.
+# Numbers are the photo page's own (img/photos/bftb2/NN-*.jpg), already edited by her, so they are not graded again.
+FEATURE = ['01', '69', '49', '57', '45', '32', '65', '21', '24', '30', '59', '37']   # open rows: both groups, then three game shots
+_bay = next(g for g in json.load(open(os.path.join(OUT, 'galleries.json'), encoding='utf-8'))['galleries'] if g['id'] == 'battle-for-the-bay-2')
+_bay = {os.path.basename(ph['img'])[:2]: ph for ph in _bay['photos']}
+feature = []
+for n in FEATURE:
+    ph = _bay[n]; p = os.path.join(OUT, ph['img'])
+    alt = 'Battle for the Bay 2: ' + ph['alt']
+    i18n_es.RAW.append(('alt="%s"' % alt, 'alt="Battle for the Bay 2: %s"' % ph['alt_es']))
+    feature.append((None, p, alt, 'events', hashlib.md5(open(p, 'rb').read()).hexdigest()[:6]))
+tiles = feature + tiles
+
+def plain_jpg(src, w, q, name):
+    im = Image.open(src).convert('RGB')
+    if im.width > w: im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+    im.save(os.path.join(OUT, 'img', name), 'JPEG', quality=q, optimize=True, progressive=True)
+    webp.emit(im, os.path.join(OUT, 'img', name))
+    return 'img/' + name, im.width / im.height
+
 GALLERY_OPEN = 6       # photos shown before the show-all button; the rest are one tap away
 gal = ''
 made = set()
 for i, (f, p, alt, cat, hsh) in enumerate(tiles):
     # position + content hash: a reorder changes the name, so no browser keeps showing the old photo
-    path, ar = jpg(p, 720, 74, 'gallery/%02d-%s.jpg' % (i + 1, hsh))
+    path, ar = (plain_jpg if f is None else jpg)(p, 720, 80 if f is None else 74, 'gallery/%02d-%s.jpg' % (i + 1, hsh))
     made.add(os.path.basename(path)); made.add(os.path.basename(path)[:-4] + '.webp')
     lazy = '' if i < 10 else ' loading="lazy"'
     hide = ' hidden' if i >= GALLERY_OPEN else ''   # the rest appear behind the show-all button

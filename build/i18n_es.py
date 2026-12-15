@@ -299,7 +299,9 @@ TEXT = {
     "69 photos by Ava Grace from the night Kava took the win.": "69 fotos de Ava Grace de la noche en que Kava se llevó la victoria.",
     "See the photos": "Ver las fotos",
     "Losing, and enjoying it. Lessons help with the first part.": "Perdiendo, y disfrutándolo. Las clases ayudan con lo primero.",
-    "New: the Battle for the Bay 2 photos &rarr;": "Nuevo: las fotos de Battle for the Bay 2 &rarr;",
+    "All 69 Battle for the Bay 2 photos &rarr;": "Las 69 fotos de Battle for the Bay 2 &rarr;",
+    "New video": "Video nuevo", "Our 2026 year in review": "Nuestro 2026 en resumen", "Watch the video": "Ver el video",
+    "839 rated games, 502 sign-ups, our first online win, and a word from our director.": "839 partidas con rating, 502 inscripciones, nuestra primera victoria en línea y unas palabras de nuestro director.",
     "Club nights, tournaments and road trips &mdash; all of it us. Click any photo to see them all.": "Noches de club, torneos y viajes &mdash; todo somos nosotros. Toca cualquier foto para verlas todas.",
     "Kava Social Club, 540 13th St W. Open 24/7. There is no chess club without them.": "Kava Social Club, 540 13th St W. Abierto 24/7. Sin ellos no hay club de ajedrez.",
     "Open 24/7 &middot; Kava &middot; K-Teas &middot; Cold brew &middot; Soft drinks &middot; Second location opening in Pinellas Park":
@@ -548,6 +550,7 @@ RAW = [
     ('<li><b>No membership, no dues.</b></li>', '<li><b>Sin membresía ni cuotas.</b></li>'),
     ('<li><b>Scan the QR at the door.</b></li>', '<li><b>Escanea el QR en la entrada.</b></li>'),
     # language switch target
+    ('aria-label="Our 2026 year in review"', 'aria-label="Nuestro 2026 en resumen"'),
     ('<a class="lang" href="#es">ES</a>', '<a class="lang" href="/">EN</a>'),
 ]
 
