@@ -119,7 +119,7 @@ for folder in sorted(alts):
         seen.add(hsh); tiles.append((f, p, alts[folder][0], alts[folder][1], hsh[:6]))
 tiles.sort(key=lambda t: rank(t[0]))
 
-# Battle for the Bay 2 leads the gallery: the best of Ava Grace's photos, players and groups first.
+# Battle for the Bay 2 joins the gallery right after the six photos shown first: the best of Ava Grace's, players and groups first.
 # Numbers are the photo page's own (img/photos/bftb2/NN-*.jpg), already edited by her, so they are not graded again.
 FEATURE = ['01', '69', '49', '57', '45', '32', '65', '21', '24', '30', '59', '37']   # open rows: both groups, then three game shots
 _bay = next(g for g in json.load(open(os.path.join(OUT, 'galleries.json'), encoding='utf-8'))['galleries'] if g['id'] == 'battle-for-the-bay-2')
@@ -130,7 +130,7 @@ for n in FEATURE:
     alt = 'Battle for the Bay 2: ' + ph['alt']
     i18n_es.RAW.append(('alt="%s"' % alt, 'alt="Battle for the Bay 2: %s"' % ph['alt_es']))
     feature.append((None, p, alt, 'events', hashlib.md5(open(p, 'rb').read()).hexdigest()[:6]))
-tiles = feature + tiles
+tiles = tiles[:6] + feature + tiles[6:]   # the club's own photos keep the top; the new ones come first after them
 
 def plain_jpg(src, w, q, name):
     im = Image.open(src).convert('RGB')
