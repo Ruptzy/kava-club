@@ -130,8 +130,8 @@ if tuesdays:
         'inline': False})
 if thursdays:
     fields.append({
-        'name': 'Thursdays · Intermediate+ at Adobe Kava, 7–11PM',
-        'value': (', '.join(stamp(d, 19, style='d') for d in thursdays)
+        'name': 'Thursdays · Intermediate+ at Adobe Kava, 8–11PM',
+        'value': (', '.join(stamp(d, 20, style='d') for d in thursdays)
                   + '\nMessage Harold first — this one is not a drop-in.')[:1024],
         'inline': False})
 for d, e in booked:

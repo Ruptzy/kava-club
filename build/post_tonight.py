@@ -62,7 +62,7 @@ def whats_on(day, events):
     if wd == 1:
         return [{'type': 'study', 'time': '8:00 PM'}]
     if wd == 3 and day >= ADOBE_FROM:
-        return [{'type': 'adobe', 'time': '7:00 PM', 'venue': 'Adobe Kava'}]
+        return [{'type': 'adobe', 'time': '8:00 PM', 'venue': 'Adobe Kava'}]
     return []
 
 
@@ -256,7 +256,7 @@ ASIDES = {
     'adobe': [
         "Bring something to write on, this one moves fast.",
         "Smaller room, so it's a proper working session.",
-        "We run seven to eleven over there.",
+        "We run eight to eleven over there.",
         "Different venue to Sunday, so double-check the address.",
     ],
 }
@@ -355,7 +355,7 @@ def countdown(day, events):
     when = '**tomorrow**' if days == 1 else '**in %d days**' % days
     title = nxt.get('title') or 'our next event'
     # spell out the other event's own day, time and place, so it never reads as tonight's
-    # (Battle for the Bay at 7pm Sunday next to a 7pm Thursday at Adobe Kava, say)
+    # (Battle for the Bay at 7pm Sunday next to an 8pm Thursday at Adobe Kava, say)
     d = date(*(int(x) for x in ahead[0].split('-')))
     at = '**%s %d %s at %s**, %s' % (d.strftime('%A'), d.day, d.strftime('%B'), time_words(nxt.get('time')),
                                  'at ' + nxt['venue'] if nxt.get('venue') else 'on the Kava Social patio')

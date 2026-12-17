@@ -213,7 +213,7 @@ function on(d){var k=iso(d),hit=(booked||[]).filter(function(e){return e.date===
   var w=d.getDay();
   if(w===0){var lg=(Math.floor(Math.round((d-ANCHOR)/864e5)/7)%2)===0;return{what:lg?L.league:L.social,time:"8:00 PM",where:L.home};}
   if(w===2)return{what:L.study,time:"8:00 PM",where:L.home};
-  if(w===4&&d>=ADOBE)return{what:L.adobe,time:"7:00 PM",where:L.adobeV};
+  if(w===4&&d>=ADOBE)return{what:L.adobe,time:"8:00 PM",where:L.adobeV};
   return null;}
 function paint(){var t=new Date();t.setHours(0,0,0,0);
   for(var i=0;i<21;i++){var d=new Date(t);d.setDate(t.getDate()+i);var e=on(d);if(!e)continue;

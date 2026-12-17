@@ -12,7 +12,7 @@ The league/standings site is a separate repo (`kava-ladder`) at **ladder.kavasoc
 - Kava Social Chess Club · 540 13th St W, Bradenton, FL 34205 · (786) 250-8993 · kavasocialchess@gmail.com
 - Meets at **Kava Social Club** (the venue and proud sponsor; thekavasocialclub.com).
 - **Sundays alternate**: social free play one week, league night the next (three-month seasons; 30 Aug 2026 was a league night, every 14 days). **Tuesdays** study night. Both 8PM–12AM.
-- **Thursdays 7–11PM: Intermediate+ study night at Adobe Kava** (second venue; address still needed; site-wide "three nights" wording not yet applied — Harold to confirm).
+- **Thursdays 8–11PM: Intermediate+ study night at Adobe Kava** (moved from 7PM, December 2026) (second venue; address still needed; site-wide "three nights" wording not yet applied — Harold to confirm).
 - Club nights are **21+** (venue rule). Rated tournaments **18+**. Lessons **all ages**.
 - A purchase is required at the venue (any item — not just kava). Never say "free".
 - US Chess affiliate **A8712949**. Established 2021 (first recorded night in the data is 25 Sep 2022 — not the founding date).

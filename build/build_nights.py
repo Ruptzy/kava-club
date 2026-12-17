@@ -437,7 +437,8 @@ def night_ld(n, es):
     title = loc(n, 'title', es) or night_type(n, es)
     desc = (loc(n, 'commentary', es) or loc(n, 'line', es) or title)[:300]
     dt = parse(n['date'])
-    start_h, end_h = (19, 23) if n.get('type') == 'adobe' else (20, 23)
+    # Adobe Kava ran 7 to 11PM until mid-December 2026, then moved to 8PM like the home nights
+    start_h, end_h = (19, 23) if n.get('type') == 'adobe' and n['date'] < '2026-12-17' else (20, 23)
     art = {"@type": "Article", "@id": page_url + "#article", "headline": title, "datePublished": n['date'] + 'T23:59:00-04:00',
            "dateModified": n.get('updated', n['date']) + 'T23:59:00-04:00', "inLanguage": 'es' if es else 'en',
            "description": desc, "url": page_url, "mainEntityOfPage": page_url,

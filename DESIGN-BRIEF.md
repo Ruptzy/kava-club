@@ -19,7 +19,7 @@ Redesign the homepage of **kavasocialchessclub.com** (currently live; source in 
 - Club phone (786) 250-8993 · kavasocialchess@gmail.com
 - **Sundays 8PM–12AM, alternating weeks:** one Sunday is *social free play*, the next is *league night* (three-month seasons; 30 Aug 2026 was a league night, every 14 days)
 - **Tuesdays 8PM–12AM:** study night (books, puzzles, grandmaster games, together)
-- **Thursdays 7PM–11PM:** *Intermediate+ study night* at **Adobe Kava** (second venue; harder material, intermediate and up; address TBC)
+- **Thursdays 8PM–11PM:** *Intermediate+ study night* at **Adobe Kava** (second venue; harder material, intermediate and up; address TBC)
 - **21+** on club nights (venue rule). Rated tournaments **18+**. Private lessons **all ages**.
 - **A purchase is required** at the venue — any item, doesn't have to be kava. Never say "free."
 - Attendance: **scan a QR code at the door.** (Never "nobody signs in.")

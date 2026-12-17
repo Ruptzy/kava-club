@@ -411,7 +411,7 @@ def build_page(lang):
          "geo": {"@type": "GeoCoordinates", "latitude": 27.4958, "longitude": -82.5720},
          "openingHoursSpecification": [
             {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Tuesday"], "opens": "20:00", "closes": "23:59"},
-            {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "19:00", "closes": "23:00"}],
+            {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "20:00", "closes": "23:00"}],
          "sameAs": ["https://www.instagram.com/kavasocialchessclub/", "https://www.facebook.com/KavaSocialChessClub",
                     "https://chess67.com/club/kava-social-chess-club", "https://new.uschess.org/user/132555/affiliates/3151294",
                     "https://ladder.kavasocialchessclub.com/", "https://www.yelp.com/biz/kava-social-chess-club-bradenton"],
@@ -432,10 +432,10 @@ def build_page(lang):
          "eventStatus": "https://schema.org/EventScheduled", "image": URL + "img/study.jpg", "offers": FREE,
          "location": place, "organizer": {"@id": URL + "#club"}, "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "typicalAgeRange": "21-"},
         {"@type": "Event", "name": ("Kava Social Chess Club — noche de estudio intermedio+ (jueves)" if es else "Kava Social Chess Club — Intermediate+ study night (Thursday)"),
-         "description": ("Jueves de 7 a 11PM en Adobe Kava, para jugadores intermedios en adelante. No es una noche abierta: escríbele a Harold primero. 21+." if es
-                         else "Thursdays 7 to 11PM at Adobe Kava, for intermediate players and up. Not a drop-in night: message Harold first. 21+."),
-         "startDate": "2026-09-10T19:00:00-04:00", "endDate": "2026-09-10T23:00:00-04:00",
-         "eventSchedule": {"@type": "Schedule", "byDay": "https://schema.org/Thursday", "startTime": "19:00", "endTime": "23:00", "repeatFrequency": "P1W", "startDate": "2026-09-10"},
+         "description": ("Jueves de 8 a 11PM en Adobe Kava, para jugadores intermedios en adelante. No es una noche abierta: escríbele a Harold primero. 21+." if es
+                         else "Thursdays 8 to 11PM at Adobe Kava, for intermediate players and up. Not a drop-in night: message Harold first. 21+."),
+         "startDate": "2026-09-10T20:00:00-04:00", "endDate": "2026-09-10T23:00:00-04:00",
+         "eventSchedule": {"@type": "Schedule", "byDay": "https://schema.org/Thursday", "startTime": "20:00", "endTime": "23:00", "repeatFrequency": "P1W", "startDate": "2026-09-10"},
          "eventStatus": "https://schema.org/EventScheduled", "image": URL + "img/study.jpg", "offers": FREE,
          "location": adobe, "organizer": {"@id": URL + "#club"}, "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "typicalAgeRange": "21-"}]}
     for ev in booked_ld(es):
