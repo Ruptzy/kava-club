@@ -3,6 +3,56 @@
  "updated": "2026-12-12",
  "nights": [
   {
+   "date": "2026-12-17",
+   "type": "adobe",
+   "title": "Double check, double trouble",
+   "title_es": "Jaque doble, problema doble",
+   "line": "Averbakh on double checks, a smorgasbord of puzzles, and sparring to close the night. Amateur Team South 2027 is coming!",
+   "line_es": "Averbakh y el jaque doble, un surtido de puzzles y partidas de práctica para cerrar la noche. ¡Se viene el Amateur Team South 2027!",
+   "commentary": "Intermediate+ night at Adobe Kava. ⚔️ Back in Chess Tactics for Advanced Players by Grandmaster Yuri Averbakh, this time on double checks: two pieces giving check at once, so the king has to move. No block, no capture, no way out. We studied just how much power that has, and how one double check can turn a game around even with lots of pieces still on the board.\nThen a smorgasbord of puzzles. 🧩 Every pattern under the sun, mixed up on purpose, so you had to find the idea yourself instead of knowing what was coming. Heavy thinking at every board.\nWe ended the night sparring: real games to put the patterns to work. 🥊\nAmateur Team South 2027 is coming in February. 🏆 A USCF rated team tournament, teams of four, and Kava Social wants a team at every level. Want in? Tell Harold or say it in Discord.\nSunday 20 December is league night two of Season 11, and Tuesday is study night. ♟️",
+   "commentary_es": "Noche Intermedio+ en Adobe Kava. ⚔️ De vuelta con Chess Tactics for Advanced Players del Gran Maestro Yuri Averbakh, esta vez con el jaque doble: dos piezas dando jaque a la vez, así que el rey tiene que moverse. Sin bloqueo, sin captura, sin salida. Estudiamos todo el poder que tiene y cómo un solo jaque doble puede darle la vuelta a una partida aunque queden muchas piezas en el tablero.\nLuego un surtido de puzzles. 🧩 Patrones de todo tipo, mezclados a propósito, para que tuvieras que encontrar la idea tú mismo sin saber lo que venía. Mucho que pensar en cada tablero.\nCerramos la noche con partidas de práctica: juegos de verdad para poner los patrones a trabajar. 🥊\nEl Amateur Team South 2027 llega en febrero. 🏆 Un torneo por equipos con rating USCF, equipos de cuatro, y Kava Social quiere un equipo en cada nivel. ¿Te apuntas? Díselo a Harold o escríbelo en Discord.\nEl domingo 20 de diciembre es la segunda noche de liga de la Temporada 11, y el martes es noche de estudio. ♟️",
+   "photo": "img/nights/2026-12-17.jpg",
+   "whole": true,
+   "photo_alt": "The Intermediate+ table at Adobe Kava smiling at the camera down a long row of boards under purple light",
+   "photo_alt_es": "La mesa Intermedio+ en Adobe Kava sonriendo a la cámara a lo largo de una fila de tableros bajo luz morada",
+   "gallery": [
+    {
+     "img": "img/nights/2026-12-17-2.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "Two players talking through a position across two boards on the patio at Adobe Kava",
+     "alt_es": "Dos jugadores comentando una posición sobre dos tableros en el patio de Adobe Kava",
+     "caption": "Heavy thinking, out loud.",
+     "caption_es": "Mucho que pensar, en voz alta."
+    },
+    {
+     "img": "img/nights/2026-12-17-3.jpg",
+     "w": 901,
+     "h": 1600,
+     "alt": "A selfie down the length of the table, players smiling over their boards",
+     "alt_es": "Una selfie a lo largo de la mesa, con jugadores sonriendo sobre sus tableros",
+     "caption": "The whole table, one selfie.",
+     "caption_es": "Toda la mesa, una selfie."
+    },
+    {
+     "img": "img/nights/2026-12-17-4.jpg",
+     "w": 901,
+     "h": 1600,
+     "alt": "Sparring games under a purple light beam, a chess book open on the table in front",
+     "alt_es": "Partidas de práctica bajo un rayo de luz morada, con un libro de ajedrez abierto en la mesa",
+     "caption": "Sparring to close the night.",
+     "caption_es": "Partidas de práctica para cerrar la noche."
+    }
+   ],
+   "email": {
+    "subject": "⚔️ Double check, double trouble",
+    "title": "Double check, double trouble",
+    "preheader": "Thursday's Intermediate+ night: Averbakh on double checks, a smorgasbord of puzzles, sparring, and Amateur Team South 2027.",
+    "intro": "Thursday the Intermediate+ table studied double checks with Averbakh ⚔️ then a smorgasbord of puzzles and sparring to close the night."
+   },
+   "updated": "2026-12-18"
+  },
+  {
    "date": "2026-12-13",
    "type": "social",
    "title": "No rain checks, just checkmates",
