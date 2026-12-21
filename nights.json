@@ -3,6 +3,283 @@
  "updated": "2026-12-12",
  "nights": [
   {
+   "date": "2026-12-20",
+   "type": "league",
+   "played": 24,
+   "rounds": 5,
+   "season": 11,
+   "title": "Scott goes five for five, and happy holidays",
+   "title_es": "Scott gana las cinco, y felices fiestas",
+   "line": "Santa hats, candy canes and twenty-four players. Scott went five for five, Sam and Joe pulled off the upsets, and happy holidays from the club!",
+   "line_es": "Gorros de Santa, bastones de caramelo y veinticuatro jugadores. Scott ganó las cinco, Sam y Joe dieron las sorpresas, ¡y felices fiestas de parte del club!",
+   "commentary": "Happy holidays from the Kava Social Chess Club! 🎄 Santa hats at the boards, candy canes glowing on the fence, and twenty-four players on the patio for league night two of Season 11. 57 games, five rounds, and plenty of holiday spirit. 🎅\nScott went five for five. 👑 The Season 10 Over 1400 champion played his first night of the new season and beat Anton, Josh, Harold, Gabriel and Benji. A perfect night, and back to the top of the ladder at 1938.\nUpset of the night: Sam. ⚡ Over Michael at 15%, rated 364 higher, then over Omar Cruz at 38% for good measure. Two nights into Season 11, Sam has four upset wins.\nThen Joe. 🚀 Over Toska at 17% and over Jenny at 21%, 3 from 5, +84 on the night, and Joe is now over 1000 for the first time this season, at 1021. And Josh beat Gabriel at 29%.\nTwo draws that felt like wins: Omar Cruz held Gabriel at 11%, then won Under 1400 on the night with 3.5. Diego held Brian O at 16%. 🤝\nWelcome to Robert P. and Carter, on their first league nights! 👋 Robert P. beat Jenny and Carter on debut and climbed +313. Carter faced a tough first draw: every first night is the hardest one, and every regular here started exactly the same way. Come back, Carter. And thanks to Brenton, our guest, who beat Josh, Jenny and Brione on his first night with us. 🙌\nOn the night: Scott won Over 1400 on 5, with Benji, Harold and Brett sharing second on 4. Omar Cruz won Under 1400 on 3.5, with Sam, Sonny and Joe on 3. Vinny took Under 1000 on two wins, with Arabella and Sean M. on 2 with a bye. 📊\nThis week: Tuesday study night is run by Gabriel. 📚 There is no Thursday night at Adobe Kava this week for the holidays. Amateur Team South 2027 is coming in February, and we want a Kava team at every level: tell Harold or say it in Discord. 🏆\nFrom all of us at the club: merry Christmas, happy holidays, and thank you for making this year the best one yet. See you on the patio. 🎁♟️",
+   "commentary_es": "¡Felices fiestas de parte del Kava Social Chess Club! 🎄 Gorros de Santa en los tableros, bastones de caramelo brillando en la cerca y veinticuatro jugadores en el patio para la segunda noche de liga de la Temporada 11. 57 partidas, cinco rondas y mucho espíritu navideño. 🎅\nScott ganó las cinco. 👑 El campeón de Más de 1400 de la Temporada 10 jugó su primera noche de la nueva temporada y le ganó a Anton, Josh, Harold, Gabriel y Benji. Una noche perfecta, y de vuelta a la cima de la tabla con 1938.\nLa sorpresa de la noche: Sam. ⚡ Sobre Michael con un 15%, 364 puntos por encima, y luego sobre Omar Cruz con un 38%, por si acaso. Dos noches de la Temporada 11, y Sam ya suma cuatro victorias sorpresa.\nLuego Joe. 🚀 Sobre Toska con un 17% y sobre Jenny con un 21%, 3 de 5, +84 en la noche, y Joe ya pasa de 1000 por primera vez esta temporada, con 1021. Y Josh le ganó a Gabriel con un 29%.\nDos tablas que supieron a victoria: Omar Cruz le sacó tablas a Gabriel con un 11% y luego ganó Menos de 1400 en la noche con 3.5. Diego le sacó tablas a Brian O con un 16%. 🤝\n¡Bienvenidos Robert P. y Carter, en su primera noche de liga! 👋 Robert P. le ganó a Jenny y a Carter en su debut y subió +313. A Carter le tocó un comienzo difícil: la primera noche siempre es la más dura, y todos los habituales empezaron exactamente igual. Vuelve, Carter. Y gracias a Brenton, nuestro invitado, que le ganó a Josh, Jenny y Brione en su primera noche con nosotros. 🙌\nEn la noche: Scott ganó Más de 1400 con 5, y Benji, Harold y Brett compartieron el segundo puesto con 4. Omar Cruz ganó Menos de 1400 con 3.5, con Sam, Sonny y Joe en 3. Vinny se llevó Menos de 1000 con dos victorias, con Arabella y Sean M. en 2 con un bye. 📊\nEsta semana: la noche de estudio del martes la dirige Gabriel. 📚 No hay noche del jueves en Adobe Kava esta semana por las fiestas. El Amateur Team South 2027 llega en febrero y queremos un equipo de Kava en cada nivel: díselo a Harold o escríbelo en Discord. 🏆\nDe parte de todos en el club: feliz Navidad, felices fiestas y gracias por hacer de este año el mejor hasta ahora. Nos vemos en el patio. 🎁♟️",
+   "photo": "img/nights/2026-12-20.jpg",
+   "whole": true,
+   "photo_alt": "League night two of Season 11: the long table on the Kava Social patio, players turned to smile at the camera, one in a Santa hat, candy cane lights on the fence",
+   "photo_alt_es": "Segunda noche de liga de la Temporada 11: la mesa larga en el patio de Kava Social, jugadores sonriendo a la cámara, uno con gorro de Santa, bastones de caramelo iluminados en la cerca",
+   "standings": [
+    {
+     "bracket": "Over 1400",
+     "bracket_es": "Más de 1400",
+     "rows": [
+      {
+       "name": "Scott",
+       "pts": 5,
+       "rec": "5-0-0",
+       "place": 1
+      },
+      {
+       "name": "Benji",
+       "pts": 4,
+       "rec": "4-0-1",
+       "place": 2
+      },
+      {
+       "name": "Harold",
+       "pts": 4,
+       "rec": "4-0-1",
+       "place": 2
+      },
+      {
+       "name": "Brett",
+       "pts": 4,
+       "rec": "4-0-1",
+       "place": 2
+      },
+      {
+       "name": "Josh",
+       "pts": 3,
+       "rec": "3-0-2",
+       "place": 5
+      },
+      {
+       "name": "Michael",
+       "pts": 3,
+       "rec": "3-0-2",
+       "place": 5
+      },
+      {
+       "name": "Brenton",
+       "pts": 3,
+       "rec": "3-0-2",
+       "place": 5,
+       "note": "guest"
+      },
+      {
+       "name": "Gabriel",
+       "pts": 2.5,
+       "rec": "2-1-2",
+       "place": 8
+      }
+     ]
+    },
+    {
+     "bracket": "Under 1400",
+     "bracket_es": "Menos de 1400",
+     "rows": [
+      {
+       "name": "Omar Cruz",
+       "pts": 3.5,
+       "rec": "3-1-1",
+       "place": 1
+      },
+      {
+       "name": "Sam",
+       "pts": 3,
+       "rec": "3-0-2",
+       "place": 2
+      },
+      {
+       "name": "Sonny",
+       "pts": 3,
+       "rec": "3-0-2",
+       "place": 2
+      },
+      {
+       "name": "Joe",
+       "pts": 3,
+       "rec": "3-0-2",
+       "place": 2
+      },
+      {
+       "name": "Brian O",
+       "pts": 2.5,
+       "rec": "2-1-2",
+       "place": 5
+      },
+      {
+       "name": "Toska",
+       "pts": 2,
+       "rec": "2-0-3",
+       "place": 6
+      },
+      {
+       "name": "Jenny",
+       "pts": 2,
+       "rec": "2-0-3",
+       "place": 6
+      },
+      {
+       "name": "Anton",
+       "pts": 2,
+       "rec": "2-0-3",
+       "place": 6
+      },
+      {
+       "name": "Robert P.",
+       "pts": 2,
+       "rec": "2-0-3",
+       "place": 6,
+       "note": "first league night"
+      },
+      {
+       "name": "Brione",
+       "pts": 0,
+       "rec": "0-0-2",
+       "place": 10
+      }
+     ]
+    },
+    {
+     "bracket": "Under 1000",
+     "bracket_es": "Menos de 1000",
+     "rows": [
+      {
+       "name": "Vinny",
+       "pts": 2,
+       "rec": "2-0-3",
+       "place": 1
+      },
+      {
+       "name": "Arabella",
+       "pts": 2,
+       "rec": "1-0-3",
+       "place": 2,
+       "note": "plus a bye"
+      },
+      {
+       "name": "Sean M.",
+       "pts": 2,
+       "rec": "1-0-3",
+       "place": 2,
+       "note": "plus a bye"
+      },
+      {
+       "name": "Diego",
+       "pts": 1.5,
+       "rec": "1-1-3",
+       "place": 4
+      },
+      {
+       "name": "Maddie",
+       "pts": 1,
+       "rec": "0-0-4",
+       "place": 5,
+       "note": "plus a bye"
+      },
+      {
+       "name": "Carter",
+       "pts": 0,
+       "rec": "0-0-5",
+       "place": 6,
+       "note": "first league night"
+      }
+     ]
+    }
+   ],
+   "upsets": [
+    [
+     "Sam",
+     "Michael",
+     "15%"
+    ],
+    [
+     "Joe",
+     "Toska",
+     "17%"
+    ],
+    [
+     "Joe",
+     "Jenny",
+     "21%"
+    ],
+    [
+     "Josh",
+     "Gabriel",
+     "29%"
+    ],
+    [
+     "Sam",
+     "Omar Cruz",
+     "38%"
+    ]
+   ],
+   "gallery": [
+    {
+     "img": "img/nights/2026-12-20-2.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "The full league table from the other end, Santa and his sleigh inflatable on the roof, players mid-game and friends watching",
+     "alt_es": "La mesa de la liga desde el otro extremo, el inflable de Santa y su trineo en el techo, jugadores en plena partida y amigos mirando",
+     "caption": "Santa was watching the boards too.",
+     "caption_es": "Santa también estaba mirando los tableros."
+    },
+    {
+     "img": "img/nights/2026-12-20-3.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "Games under the tiki roof with candy cane lights behind, a player in a Santa hat moving a piece",
+     "alt_es": "Partidas bajo el techo de tiki con bastones de caramelo iluminados detrás, un jugador con gorro de Santa moviendo una pieza",
+     "caption": "Santa hat on, clock running.",
+     "caption_es": "Gorro de Santa puesto, reloj corriendo."
+    }
+   ],
+   "email": {
+    "lead": true,
+    "subject": "🎄 Happy holidays! Scott goes five for five",
+    "title": "Scott goes five for five, and happy holidays",
+    "preheader": "Twenty-four players for league night two: Scott perfect, Sam and Joe with the upsets, welcome Robert P. and Carter, and Gabriel runs Tuesday.",
+    "intro": "Happy holidays from the Kava Social Chess Club! 🎄 Santa hats at the boards, candy canes on the fence, and twenty-four players for league night two of Season 11.",
+    "wins_emoji": "👑",
+    "wins_label": "League night two of Season 11",
+    "wins": [
+     [
+      "👑 Perfect night",
+      "Scott",
+      "Five for five: Anton, Josh, Harold, Gabriel and Benji."
+     ],
+     [
+      "⚡ Upset of the night",
+      "Sam",
+      "Over Michael at 15%, then Omar Cruz at 38%."
+     ],
+     [
+      "🚀 Over 1000",
+      "Joe",
+      "Over Toska at 17% and Jenny at 21%. +84, now 1021."
+     ],
+     [
+      "Under 1400",
+      "Omar Cruz",
+      "Won the night on 3.5, with a draw against Gabriel."
+     ],
+     [
+      "Under 1000",
+      "Vinny",
+      "Two wins to take the night."
+     ]
+    ],
+    "body": [
+     "👋 Welcome to Robert P. and Carter on their first league nights. Robert P. climbed +313 on debut. Thanks to Brenton, our guest, for three wins!",
+     "📚 This week: Gabriel runs Tuesday study night, and there is no Thursday night at Adobe Kava for the holidays.",
+     "🏆 Amateur Team South 2027 is in February. We want a Kava team at every level: tell Harold or say it in Discord.",
+     "🎁 Merry Christmas and happy holidays from all of us. Thank you for making this year the best one yet."
+    ]
+   },
+   "updated": "2026-12-21"
+  },
+  {
    "date": "2026-12-17",
    "type": "adobe",
    "title": "Double check, double trouble",

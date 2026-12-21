@@ -65,6 +65,24 @@
    "title_es": "Hoy no hay club: feliz Día de Acción de Gracias",
    "note": "Adobe Kava night is off for Thanksgiving. Enjoy your family and friends. We're back Sunday, Nov 29 at 8:00 PM.",
    "note_es": "La noche en Adobe Kava se cancela por Acción de Gracias. Disfruta con tu familia y amigos. Volvemos el domingo 29 de noviembre a las 8:00 PM."
+  },
+  {
+   "date": "2026-12-22",
+   "type": "study",
+   "title": "Study night with Gabriel",
+   "title_es": "Noche de estudio con Gabriel",
+   "time": "8:00 PM",
+   "note": "Gabriel runs study night this week. Same patio, same time, every level welcome.",
+   "note_es": "Gabriel dirige la noche de estudio esta semana. El mismo patio, la misma hora, todos los niveles son bienvenidos."
+  },
+  {
+   "date": "2026-12-24",
+   "type": "closed",
+   "replaces": "adobe",
+   "title": "No Adobe Kava night this week: happy holidays",
+   "title_es": "No hay noche en Adobe Kava esta semana: felices fiestas",
+   "note": "The Thursday night at Adobe Kava is off for Christmas Eve. Merry Christmas and happy holidays!",
+   "note_es": "La noche del jueves en Adobe Kava se cancela por Nochebuena. ¡Feliz Navidad y felices fiestas!"
   }
  ],
  "_comment_marks": "Month-long challenges. Every day from \"from\" to \"to\" gets a tiny pawn on the calendar; tapping a day shows \"Day N of M\" with the note and links.",

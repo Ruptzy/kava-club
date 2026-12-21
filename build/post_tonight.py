@@ -390,6 +390,10 @@ def message(day, on, events=()):
         second = once(SECONDS[kind], 'second-' + kind, turn, FALLBACK_SECOND)
         where = ' at Adobe Kava' if kind == 'adobe' else ''
         parts = [first, second]
+        # a regular night booked in the calendar with a note (who runs it, what changes) says so
+        note = ' '.join((e.get('note') or '').split())
+        if note:
+            parts.insert(1, '📌 ' + note)
         if chance(3):
             aside = once(ASIDES['adobe' if kind == 'adobe' else 'home'], 'aside', k)
             if aside:
