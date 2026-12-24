@@ -3,6 +3,63 @@
  "updated": "2026-12-12",
  "nights": [
   {
+   "date": "2026-12-22",
+   "type": "study",
+   "title": "Gabriel holds the fort",
+   "title_es": "Gabriel aguanta el fuerte",
+   "line": "I was away this week, so Gabriel ran study night: more defense, a sparring position with a nasty pin, and the space filled up anyway. Thank you, Gabriel!",
+   "line_es": "No pude estar esta semana, así que Gabriel dirigió la noche de estudio: más defensa, una posición de sparring con una clavada fea, y el espacio se llenó de todas formas. ¡Gracias, Gabriel!",
+   "commentary": "Study night went on without the director. 📚 Harold was away this Tuesday, so Gabriel stepped in as teacher and ran the study table. More defense from Mastering Chess Defence: how to hold a position when the other side is pushing, and the calm moves that keep a game alive. 🛡️\nAnd the space filled up anyway. 🙌 No director, two days before Christmas, and people still came out to the patio to study, play and talk chess under the candy cane lights. That says everything about this club. Thank you, Gabriel, for holding the fort! 🎄\nThen sparring, from a set position. ⚔️ White to move: black's bishop has just landed on d4 and black is a piece up for the moment. Take it back on d4, and the queen on a5 is lined up on your knight and your king. Can you hold it together and keep the game level? That was the test.\nMeanwhile Omar took on Rudolph, chess.com's holiday bot, and the games were as funny as you'd expect from a reindeer with a rating. 🦌😂\nNext up: Sunday 27 December is social night on the patio, Tuesday 29 December is study night, and league night three is Sunday 3 January. Merry Christmas and happy holidays, everyone! 🎁♟️",
+   "commentary_es": "La noche de estudio siguió sin el director. 📚 Harold no estuvo este martes, así que Gabriel tomó el lugar de profesor y dirigió la mesa de estudio. Más defensa de Mastering Chess Defence: cómo aguantar una posición cuando el rival aprieta, y las jugadas tranquilas que mantienen viva una partida. 🛡️\nY el espacio se llenó de todas formas. 🙌 Sin director, a dos días de Navidad, y aun así la gente vino al patio a estudiar, jugar y hablar de ajedrez bajo los bastones de caramelo iluminados. Eso lo dice todo sobre este club. ¡Gracias, Gabriel, por aguantar el fuerte! 🎄\nLuego sparring, desde una posición preparada. ⚔️ Juegan las blancas: el alfil negro acaba de llegar a d4 y las negras tienen una pieza de más por ahora. Recupérala en d4, y la dama de a5 queda alineada con tu caballo y tu rey. ¿Puedes mantenerlo todo en pie y dejar la partida igualada? Esa era la prueba.\nMientras tanto, Omar se enfrentó a Rudolph, el bot navideño de chess.com, y las partidas fueron tan divertidas como cabe esperar de un reno con rating. 🦌😂\nLo que viene: el domingo 27 de diciembre es noche social en el patio, el martes 29 de diciembre es noche de estudio, y la tercera noche de liga es el domingo 3 de enero. ¡Feliz Navidad y felices fiestas a todos! 🎁♟️",
+   "photo": "img/nights/2026-12-22.jpg",
+   "whole": true,
+   "photo_alt": "Tuesday study night: the long table on the Kava Social patio, players turned to the camera over their boards, candy cane lights on the fence behind",
+   "photo_alt_es": "Noche de estudio del martes: la mesa larga en el patio de Kava Social, jugadores mirando a la cámara sobre sus tableros, bastones de caramelo iluminados en la cerca",
+   "diagram": {
+    "img": "img/nights/2026-12-22-position.jpg",
+    "w": 900,
+    "h": 900,
+    "alt": "The sparring position, white to move: a black bishop on d4, the black queen on a5 lined up with the white knight on c3 and the white king on e1, a white pawn on e6",
+    "alt_es": "La posición de sparring, juegan las blancas: un alfil negro en d4, la dama negra en a5 alineada con el caballo blanco de c3 y el rey blanco de e1, un peón blanco en e6",
+    "caption": "The sparring position. White to move: win the piece back and survive the pin from a5.",
+    "caption_es": "La posición de sparring. Juegan las blancas: recupera la pieza y sobrevive a la clavada desde a5."
+   },
+   "gallery": [
+    {
+     "img": "img/nights/2026-12-22-2.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "Players gathered around the tables under the tiki roof, one standing and pointing across the patio, candy cane lights along the fence",
+     "alt_es": "Jugadores reunidos alrededor de las mesas bajo el techo de tiki, uno de pie señalando al otro lado del patio, bastones de caramelo iluminados en la cerca",
+     "caption": "No director, still a full patio.",
+     "caption_es": "Sin director, y el patio igual de lleno."
+    },
+    {
+     "img": "img/nights/2026-12-22-3.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "Two players mid-move at the front table, more games running along the table behind them under the purple lights",
+     "alt_es": "Dos jugadores en plena jugada en la mesa del frente, más partidas en la mesa de atrás bajo las luces moradas",
+     "caption": "Sparring time: hold the position.",
+     "caption_es": "Hora del sparring: aguanta la posición."
+    }
+   ],
+   "email": {
+    "lead": true,
+    "subject": "🛡️ Gabriel holds the fort on study night",
+    "title": "Gabriel holds the fort",
+    "preheader": "The director was away, Gabriel ran study night, the space filled up anyway, and Omar met Rudolph the chess.com reindeer.",
+    "intro": "Merry Christmas from the Kava Social Chess Club! 🎄 Harold was away on Tuesday, so Gabriel stepped in to run study night, and the patio filled up anyway.",
+    "body": [
+     "🛡️ More defense from Mastering Chess Defence, then sparring from a set position: win the piece back on d4 and survive the pin from a5.",
+     "🦌 Omar took on Rudolph, chess.com's holiday bot. The games were as funny as you'd expect.",
+     "📅 Sunday 27 December is social night, Tuesday 29 December is study night, and league night three is Sunday 3 January.",
+     "🎁 Merry Christmas and happy holidays from all of us!"
+    ]
+   },
+   "updated": "2026-12-24"
+  },
+  {
    "date": "2026-12-20",
    "type": "league",
    "played": 24,
