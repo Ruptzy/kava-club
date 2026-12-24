@@ -102,7 +102,7 @@ a.tile{display:block;color:inherit;transition:transform .35s var(--ease)}a.tile:
 /* calendar */
 .upnext{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px;border-top:1px solid var(--rule-2)}
 .upnext>div{padding:24px;border-right:1px solid var(--rule)}.upnext>div:first-child{padding-left:0}.upnext>div:last-child{border-right:0;padding-right:0}
-.upnext .dd{font-size:64px;font-variation-settings:"wdth" 120}.upnext .w{color:var(--scarlet);margin-top:8px}.upnext .tonight .w::before{content:"";display:inline-block;width:7px;height:7px;border-radius:999px;background:var(--scarlet);margin-right:8px;vertical-align:middle}html.js .upnext .tonight .w::before{animation:live 2.6s ease-in-out infinite}@keyframes live{0%,100%{box-shadow:0 0 0 0 rgba(254,39,58,.45);opacity:1}55%{box-shadow:0 0 0 6px rgba(254,39,58,0);opacity:.5}}.upnext h3{font-size:22px;margin-top:16px}.upnext .meta{margin-top:8px;font-weight:400;letter-spacing:.1em}.upnext p{font-size:17px;color:var(--ink-2);margin-top:8px}
+.upnext .dd{font-size:64px;font-variation-settings:"wdth" 120}.upnext .off .dd,.upnext .off h3{color:var(--ink-3)}.upnext .off .w{color:var(--ink-3)}.upnext .w{color:var(--scarlet);margin-top:8px}.upnext .tonight .w::before{content:"";display:inline-block;width:7px;height:7px;border-radius:999px;background:var(--scarlet);margin-right:8px;vertical-align:middle}html.js .upnext .tonight .w::before{animation:live 2.6s ease-in-out infinite}@keyframes live{0%,100%{box-shadow:0 0 0 0 rgba(254,39,58,.45);opacity:1}55%{box-shadow:0 0 0 6px rgba(254,39,58,0);opacity:.5}}.upnext h3{font-size:22px;margin-top:16px}.upnext .meta{margin-top:8px;font-weight:400;letter-spacing:.1em}.upnext p{font-size:17px;color:var(--ink-2);margin-top:8px}
 .calhead{display:flex;align-items:baseline;justify-content:space-between;margin-top:64px;padding-bottom:12px;border-bottom:1px solid var(--rule-2)}
 .calhead h3{font-size:26px}.calnav{display:flex;gap:28px}.calnav button{background:none;border:0;color:var(--cream);font-family:var(--fm);font-weight:700;text-transform:uppercase;letter-spacing:.18em;font-size:12px;padding:4px 0}.calnav button:hover{color:var(--scarlet)}
 .grid7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
@@ -334,7 +334,7 @@ var soc=document.querySelector("#navbar .soc"),lang=document.querySelector("#nav
 <section class="ch" id="events">
   <div class="chhead"><div class="num rv-num">03</div><div class="m lbl">What's on</div></div>
   <div>
-    <div class="c2 end"><h2 class="d h2 rv">This month at the club</h2><p class="body rv">Sundays alternate between social and league. Tuesdays are study night. Thursdays are a harder study night at Adobe Kava for intermediate players and up &mdash; message Harold first, it isn't a drop-in. Tournaments, lectures and simuls are added as they're booked.</p></div>
+    <div class="c2 end"><h2 class="d h2 rv">Coming up at the club</h2><p class="body rv">Sundays: social or league. Tuesdays: study. Thursdays: Intermediate+ at Adobe Kava, message Harold first.</p></div>
     <div class="upnext" id="upnext"></div>
     <div class="calmore"><a class="btn btn-p" href="/calendar/">See the full calendar<i class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></i></a><a class="btn btn-s" href="/calendar.ics">Add the club to your calendar<i class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></i></a></div>
   </div>
@@ -346,7 +346,7 @@ var soc=document.querySelector("#navbar .soc"),lang=document.querySelector("#nav
     var ANCHOR=new Date(2026,7,30); // a league Sunday; league every 14 days
     var VENUE="Kava Social Club, 540 13th St W, Bradenton FL 34205";
     var VENUE2="Adobe Kava, 1302 13th Ave W, Bradenton FL 34205";
-    var EVENTS_URL="events.json";
+    var EVENTS_URL="events.json", STUDY="";
     var today=new Date(); today.setHours(0,0,0,0);
     var view=new Date(today.getFullYear(),today.getMonth(),1);
     var sel=null, stored=[], marks=[];
@@ -415,12 +415,22 @@ var soc=document.querySelector("#navbar .soc"),lang=document.querySelector("#nav
         return '<div class="evi mkr"><div class="m t">'+(ES?'Reto del mes · Día ':'Monthly challenge · Day ')+n+(ES?' de ':' of ')+of+'</div><b>'+esc(loc(m,"title"))+'</b>'+(loc(m,"note")?'<p>'+esc(loc(m,"note"))+'</p>':'')+'<div class="acts">'+(u?'<a href="'+esc(u)+'">'+(ES?'Ver el reto':'See the challenge')+'</a>':'')+(m.discord?'<a href="'+esc(m.discord)+'" target="_blank" rel="noopener">'+(ES?'Comparte tu partida en el Discord':'Share your game in the Discord')+'</a>':'')+'</div></div>';
       }).join("");
     }
+    // "8:00 PM – 12:00 AM" reads as "8pm – midnight" on the cards
+    function short(t){return String(t||"").replace(/12:00\s*AM/i,ES?"medianoche":"midnight").replace(/(\d{1,2}):00\s*([AP])M/gi,function(m,h,p){return h+p.toLowerCase()+"m";}).replace(/(\d{1,2}:\d{2})\s*([AP])M/gi,function(m,h,p){return h+p.toLowerCase()+"m";});}
     function renderUpNext(){
       var box=document.getElementById("upnext"); if(!box) return; var items=[];
       for(var i=0;i<60&&items.length<3;i++){var d=new Date(today); d.setDate(today.getDate()+i); eventsOn(d).forEach(function(e){ if(items.length<3) items.push({d:d,e:e}); });}
       box.innerHTML=items.map(function(x){
-        var w=(x.d.getTime()===today.getTime())?"Tonight":DOW[x.d.getDay()]+" · "+MS[x.d.getMonth()];
-        return '<div'+(x.d.getTime()===today.getTime()?' class="tonight"':'')+'><div><div class="d dd">'+x.d.getDate()+'</div><div class="m w">'+w+'</div></div><div><h3 class="d">'+esc(loc(x.e,"title"))+'</h3><div class="m meta">'+esc(x.e.time||"")+' · '+esc(x.e.venue||"Kava Social Club")+'</div>'+(loc(x.e,"note")?'<p>'+esc(loc(x.e,"note"))+'</p>':'')+'</div></div>';
+        var e=x.e, now=x.d.getTime()===today.getTime(), off=e.type==="closed";
+        var w=(now&&!off)?"Tonight":DOW[x.d.getDay()]+" · "+MS[x.d.getMonth()];
+        // a cancelled night says so plainly, in grey, with the reason underneath
+        var h=off?(ES?(now?"Hoy no hay club":"No hay club"):(now?"No club tonight":"No club")):loc(e,"title");
+        // the home patio goes without saying; only somewhere else is named
+        var meta=off?"":[short(e.time),(e.venue&&e.venue!=="Kava Social Club")?e.venue:""].filter(Boolean).join(" · ");
+        var note=loc(e,"note");
+        // a regular study night names the book the room is working through
+        if(e.type==="study"&&!e.date&&STUDY) note=ES?("Seguimos con "+STUDY+", todos juntos."):("The room is working through "+STUDY+" together.");
+        return '<div class="'+(off?'off':now?'tonight':'')+'"><div><div class="d dd">'+x.d.getDate()+'</div><div class="m w">'+w+'</div></div><div><h3 class="d">'+esc(h)+'</h3>'+(meta?'<div class="m meta">'+esc(meta)+'</div>':'')+(note?'<p>'+esc(note)+'</p>':'')+'</div></div>';
       }).join("");
     }
     var side=document.getElementById("calSide"), veil=document.getElementById("calVeil");
@@ -449,6 +459,7 @@ var soc=document.querySelector("#navbar .soc"),lang=document.querySelector("#nav
     }
     sel=new Date(today); renderAll();
     // booked events (tournaments, lectures, simuls) come from events.json, written by the admin console
+    if(window.fetch){fetch("study.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null;}).then(function(j){ if(j&&j.book&&!(j.finished&&j.finished>=(j.started||""))){STUDY=j.book; renderUpNext();} }).catch(function(){});}
     if(window.fetch){fetch(EVENTS_URL,{cache:"no-cache"}).then(function(r){return r.ok?r.json():null;}).then(function(j){ if(j&&j.events){stored=j.events; marks=j.marks||[]; renderAll();} }).catch(function(){});}
   })();
   </script>

@@ -277,7 +277,7 @@ TEXT = {
     "They're here to teach, not to hunt easy wins. It's in our code of conduct.": "Están para enseñar, no para buscar victorias fáciles. Está en nuestro código de conducta.",
     "Yes. The director and several members are bilingual.": "Sí. El director y varios miembros son bilingües.",
     "See you on the patio.": "Nos vemos en el patio.",
-    "This month at the club": "Este mes en el club",
+    "Coming up at the club": "Próximamente en el club",
     "(786) 250-8993 &middot; text or call": "(786) 250-8993 &middot; llama o escribe",
     "Your name": "Tu nombre", "Your email": "Tu correo", "Message": "Mensaje", "Send": "Enviar",
     "People and platforms that support us": "Personas y plataformas que nos apoyan",
@@ -356,8 +356,8 @@ TEXT = {
         "Todo el salón trabaja junto con libros, problemas y partidas de grandes maestros. Los jugadores fuertes explican, no dan cátedra.",
     # calendar
     "What's on": "Qué hay",
-    "Sundays alternate between social and league. Tuesdays are study night. Thursdays are a harder study night at Adobe Kava for intermediate players and up &mdash; message Harold first, it isn't a drop-in. Tournaments, lectures and simuls are added as they're booked.":
-        "Los domingos alternan entre social y liga. Los martes son noche de estudio. Los jueves hay una noche de estudio más exigente en Adobe Kava para nivel intermedio en adelante &mdash; escríbele a Harold antes, no es de entrada libre. Torneos, charlas y simultáneas se agregan a medida que se confirman.",
+    "Sundays: social or league. Tuesdays: study. Thursdays: Intermediate+ at Adobe Kava, message Harold first.":
+        "Domingos: social o liga. Martes: estudio. Jueves: Intermedio+ en Adobe Kava, escríbele a Harold antes.",
     "Today": "Hoy", "Social Sunday": "Domingo social", "League night": "Noche de liga", "Study night &middot; Tuesday": "Noche de estudio &middot; Martes",
     "Intermediate+ &middot; Thursday": "Intermedio+ &middot; Jueves", "Tournament": "Torneo", "Lecture / simul": "Charla / simultánea", "Special": "Especial",
     "Intermediate+": "Intermedio+", "Club battle": "Batalla de clubes", "Club outing": "Salida del club", "Theme night": "Noche temática",
@@ -451,7 +451,7 @@ RAW = [
     ('{social:"Social",league:"League",study:"Study",adobe:"Intermediate+",battle:"Club battle",outing:"Club outing",theme:"Theme night",tournament:"Tournament",lecture:"Lecture",simul:"Simul",special:"Special"}',
      '{social:"Social",league:"Liga",study:"Estudio",adobe:"Intermedio+",battle:"Batalla de clubes",outing:"Salida del club",theme:"Noche temática",tournament:"Torneo",lecture:"Charla",simul:"Simultánea",special:"Especial"}'),
     ('el.querySelector(".w").textContent="Tonight"', 'el.querySelector(".w").textContent="Hoy"'),
-    ('?"Tonight":DOW[x.d.getDay()]', '?"Hoy":DOW[x.d.getDay()]'),
+    ('(now&&!off)?"Tonight":DOW[x.d.getDay()]', '(now&&!off)?"Hoy":DOW[x.d.getDay()]'),
     ('t.textContent="Pick a day"', 't.textContent="Elige un día"'),
     ("Click any date to see what\\'s on.", "Toca cualquier fecha para ver qué hay."),
     ('Nothing scheduled. The club meets Sundays and Tuesdays.', 'Nada programado. El club se reúne domingos y martes.'),
