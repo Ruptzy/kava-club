@@ -45,7 +45,11 @@ def png(src, w, name, square=False):
     return 'img/' + name
 
 # ---------------- assets (written once, shared by both languages) ----------------
-M = {'LOGO': png(LOGO_SRC, 224, 'logo.png', square=True)}
+# while a holiday logo is up, img/logo.png is that logo and the regular one waits in img/logo-regular.png;
+# the daily Tonight workflow puts it back after the holidays, so a build here must not overwrite either
+_reg = 'logo-regular.png' if os.path.exists(os.path.join(OUT, 'img', 'logo-regular.png')) else 'logo.png'
+png(LOGO_SRC, 224, _reg, square=True)
+M = {'LOGO': 'img/logo.png'}
 hero = [('HERO', os.path.join(LG, 'hero-crop.jpg'), 1000, 76, 'hero.jpg'), ('SOCIAL', 'Kava social chess girls.png', 1100, 80, 'social.jpg'), ('SOCIAL2', r'D:\Pictures\Kava\Battle for the Bay 2 (2026-11-15)\cropped\IMG_5554.jpg', 1100, 82, 'social2-bftb2.jpg'),
         ('STUDY', 'chrome_GRnR26LSto.png', 1100, 80, 'study.jpg'), ('COACH', 'chrome_q4UzvZj71T.png', 1100, 80, 'coach.jpg'),
         ('COACH2', 'Tournament Harold.jpg', 1100, 80, 'coach2.jpg'), ('SEASON', 'IMG_8373.jpg', 1200, 78, 'season.jpg'),

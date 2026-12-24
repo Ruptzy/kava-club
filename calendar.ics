@@ -58,6 +58,7 @@ LOCATION:Kava Social Club\, 540 13th St W\, Bradenton\, FL 34205
 DESCRIPTION:Every Tuesday. The room works through books\, puzzles and grandmaster games together. 21+.
 URL:https://kavasocialchessclub.com/calendar/
 RRULE:FREQ=WEEKLY;BYDAY=TU
+EXDATE;TZID=America/New_York:20261222T200000
 END:VEVENT
 BEGIN:VEVENT
 UID:booked-2026-10-03-battle-for-the-bay-tampa-vs-bradenton@kavasocialchessclub.com
@@ -107,6 +108,16 @@ DTEND;TZID=America/New_York:20261115T220000
 SUMMARY:Battle for the Bay 2: Bradenton vs Tampa - Kava Social Chess Club
 LOCATION:Kava Social Club\, 540 13th St W\, Bradenton\, FL 34205
 DESCRIPTION:Round two\, on our patio: Tampa Knights against Kava Social. A five-round Swiss team battle in four sections\, G/15 d5\, every win a point for your team. Section prizes of $100\, $60\, $40 and $30\, a trophy for every section winner and a Best Female Player trophy. Entry $20 online\, $25 at the door. All levels welcome\, 21+.
+URL:https://kavasocialchessclub.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:booked-2026-12-22-study-night-with-gabriel@kavasocialchessclub.com
+DTSTAMP:20260910T000000Z
+DTSTART;TZID=America/New_York:20261222T200000
+DTEND;TZID=America/New_York:20261222T230000
+SUMMARY:Study night with Gabriel - Kava Social Chess Club
+LOCATION:Kava Social Club\, 540 13th St W\, Bradenton\, FL 34205
+DESCRIPTION:Gabriel runs study night this week. Same patio\, same time\, every level welcome.
 URL:https://kavasocialchessclub.com/calendar/
 END:VEVENT
 END:VCALENDAR
