@@ -3,6 +3,41 @@
  "updated": "2026-12-12",
  "nights": [
   {
+   "date": "2026-12-27",
+   "type": "social",
+   "title": "Twenty-five on the patio to close out 2026",
+   "title_es": "Veinticinco en el patio para cerrar 2026",
+   "line": "Back from the holidays to a full patio: twenty-five players through the night, fresh new faces, every level at the same tables. Chess at an all-time high going into 2027.",
+   "line_es": "De vuelta de las fiestas a un patio lleno: veinticinco jugadores durante la noche, caras nuevas, todos los niveles en las mismas mesas. El ajedrez en su mejor momento rumbo a 2027.",
+   "commentary": "The last Sunday of 2026, and the patio was full. ♟️ Twenty-five players came through over the night, in and out, every board busy from the first move to the last. Free play, every level at the same tables, and a lot of fresh new faces. Welcome! 👋\nThat's the whole idea of social night: no brackets, no pressure, just pull up a chair and play whoever's across from you. Beginners next to regulars, quick games, long thinks, rematches and plenty of laughs. 😄\nAnd the director is back! 🙌 Harold was at the boards again after the holidays, and the club is heading into the new year with chess at an all-time high. Thank you to everyone who kept the nights going over Christmas. 🎄\nNext up: Tuesday 29 December is study night, and league night three of Season 11 is Sunday 3 January. See you in 2027! 🎆",
+   "commentary_es": "El último domingo de 2026, y el patio estaba lleno. ♟️ Veinticinco jugadores pasaron durante la noche, entrando y saliendo, con cada tablero ocupado de la primera jugada a la última. Juego libre, todos los niveles en las mismas mesas y muchas caras nuevas. ¡Bienvenidos! 👋\nDe eso se trata la noche social: sin brackets, sin presión, solo acerca una silla y juega con quien tengas enfrente. Principiantes junto a habituales, partidas rápidas, pensadas largas, revanchas y muchas risas. 😄\n¡Y el director está de vuelta! 🙌 Harold volvió a los tableros después de las fiestas, y el club entra al año nuevo con el ajedrez en su mejor momento. Gracias a todos los que mantuvieron vivas las noches durante la Navidad. 🎄\nLo que viene: el martes 29 de diciembre es noche de estudio, y la tercera noche de liga de la Temporada 11 es el domingo 3 de enero. ¡Nos vemos en 2027! 🎆",
+   "photo": "img/nights/2026-12-27.jpg",
+   "whole": true,
+   "photo_alt": "Social Sunday on the Kava Social patio: a long table of games under the purple lights, candy cane lights on the fence, players deep in thought",
+   "photo_alt_es": "Domingo social en el patio de Kava Social: una mesa larga de partidas bajo las luces moradas, bastones de caramelo iluminados en la cerca, jugadores concentrados",
+   "gallery": [
+    {
+     "img": "img/nights/2026-12-27-2.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "A wide view of the patio at night, the long tables lined with players and boards, people standing and watching, the downtown tower lit up behind",
+     "alt_es": "Vista amplia del patio de noche, las mesas largas llenas de jugadores y tableros, gente de pie mirando, la torre del centro iluminada detrás",
+     "caption": "Every seat taken, all night long.",
+     "caption_es": "Cada asiento ocupado, toda la noche."
+    },
+    {
+     "img": "img/nights/2026-12-27-3.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "Players at a table by the back wall, one with arms crossed over the board, others leaning in over their games",
+     "alt_es": "Jugadores en una mesa junto a la pared del fondo, uno con los brazos cruzados frente al tablero, otros inclinados sobre sus partidas",
+     "caption": "Arms crossed means a big think.",
+     "caption_es": "Brazos cruzados: está pensando en grande."
+    }
+   ],
+   "updated": "2026-12-29"
+  },
+  {
    "date": "2026-12-22",
    "type": "study",
    "title": "Gabriel holds the fort",
