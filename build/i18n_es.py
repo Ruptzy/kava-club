@@ -425,7 +425,7 @@ TEXT = {
     "A free chess opening notebook and trainer. Import your Lichess studies or Chess.com games, drill your lines with spaced repetition, and see exactly where your games go wrong. Works offline, built for players and coaches.":
         "Un cuaderno y entrenador de aperturas gratuito. Importa tus estudios de Lichess o partidas de Chess.com, practica tus líneas con repetición espaciada y ve exactamente dónde se tuercen tus partidas. Funciona sin conexión, hecho para jugadores y entrenadores.",
     # contact
-    "Contact": "Contacto", "Ask us anything. Then come Sunday.": "Pregúntanos lo que sea. Y luego ven el domingo.",
+    "Contact": "Contacto", "Ask us anything.<br>Then come Sunday.": "Pregúntanos lo que sea.<br>Y luego ven el domingo.",
     "Never played, or haven't since school? Ask. Somebody answers, usually the same day.": "¿Nunca has jugado, o no juegas desde la escuela? Pregunta. Alguien responde, casi siempre el mismo día.",
     "Email": "Correo", "Text or call": "Llama o escribe", "Rated on Google": "Calificados en Google",
     "Honest reviews help the next person decide to walk in": "Las reseñas honestas ayudan a la siguiente persona a decidirse a entrar",
