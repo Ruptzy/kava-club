@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 600" role="img" aria-label="HD LAN Gaming">
+<rect width="1060" height="600" fill="#141719"/>
+<g transform="translate(150 0) skewX(-14)"><path d="M52 256 V32 H368" fill="none" stroke="#1769C2" stroke-width="22" stroke-linejoin="miter"/>
+<path d="M552 438 H868 V214" fill="none" stroke="#1769C2" stroke-width="22" stroke-linejoin="miter"/>
+<rect x="80" y="60" width="390" height="300" fill="none" stroke="#F2C14E" stroke-width="22"/>
+<g fill="#F5F6F2"><rect x="145" y="105" width="70" height="210"/><rect x="335" y="105" width="70" height="210"/><rect x="210" y="180" width="130" height="58"/></g>
+<rect x="430" y="110" width="410" height="300" fill="#141719" stroke="#141719" stroke-width="50"/>
+<rect x="430" y="110" width="410" height="300" fill="none" stroke="#F2C14E" stroke-width="22"/>
+<g fill="#F5F6F2"><path fill-rule="evenodd" d="M510 155 H692 Q770 155 770 233 V287 Q770 365 692 365 H510 Z M582 215 H676 Q698 215 698 237 V283 Q698 305 676 305 H582 Z"/></g>
+<g transform="translate(80 0) scale(1.0782 1)"><path d="M9.0 486 V553.0 H68 M95.0 562 V495.0 H145.0 V562 M95.0 527.8 H145.0 M181.0 562 V495.0 L231.0 553.0 V486 M344 495.0 H285.0 V553.0 H335.0 V524.0 H306.6 M371.0 562 V495.0 H421.0 V562 M371.0 527.8 H421.0 M457.0 562 V495.0 H525.0 V562 M491.0 495.0 V531.6 M561.0 486 V562 M597.0 562 V495.0 L647.0 553.0 V486 M742 495.0 H683.0 V553.0 H733.0 V524.0 H704.6" fill="none" stroke="#F2C14E" stroke-width="18" stroke-linejoin="miter" stroke-linecap="butt"/></g></g>
+</svg>

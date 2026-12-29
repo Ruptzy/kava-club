@@ -281,6 +281,10 @@ TEXT = {
     "(786) 250-8993 &middot; text or call": "(786) 250-8993 &middot; llama o escribe",
     "Your name": "Tu nombre", "Your email": "Tu correo", "Message": "Mensaje", "Send": "Enviar",
     "People and platforms that support us": "Personas y plataformas que nos apoyan",
+    "Other local gaming groups": "Otros grupos de juego locales",
+    "More good nights out in Bradenton": "Más noches buenas en Bradenton",
+    "Halo and Call of Duty": "Halo y Call of Duty",
+    "In-person 2v2 nights on real Xboxes, all in one room. Every level welcome, gear provided.": "Noches 2v2 en persona con Xbox de verdad, todos en la misma sala. Todos los niveles, equipo incluido.",
     "Where we're listed": "Dónde aparecemos", "Local guides and chess directories": "Guías locales y directorios de ajedrez",
     "The local guide to things to do. Find us under Meet People.": "La guía local de qué hacer. Estamos en la sección Meet People.",
     "Our verified club. Join for online team matches.": "Nuestro club verificado. Únete para los matches por equipos en línea.",
@@ -551,6 +555,8 @@ RAW = [
     ('<li><b>Scan the QR at the door.</b></li>', '<li><b>Escanea el QR en la entrada.</b></li>'),
     # language switch target
     ('aria-label="Our 2026 year in review"', 'aria-label="Nuestro 2026 en resumen"'),
+    ('href="https://hdlangaming.com/"', 'href="https://hdlangaming.com/es"'),
+    ('Visit HD Lan Gaming<', 'Visita HD Lan Gaming<'),
     ('<a class="lang" href="#es">ES</a>', '<a class="lang" href="/">EN</a>'),
 ]
 

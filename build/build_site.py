@@ -86,6 +86,7 @@ for key, fn, out in [('TAB_ALL', 'all.png', 'bracket-all.png'), ('TAB_O1400', 'o
     M[key] = png(os.path.join(LG, fn), 900, out)
 shutil.copy(os.path.join(LG, 'uschess.svg'), os.path.join(OUT, 'img', 'logos', 'uschess.svg')); M['L_USCHESS'] = 'img/logos/uschess.svg'
 M['L_CHESSCOM'] = png(os.path.join(LG, 'chesscom.png'), 480, 'logos/chesscom.png')
+M['L_HDLAN'] = 'img/logos/hd-lan.svg'   # HD Lan Gaming, kept as a drawing
 M['L_VIBING'] = png(os.path.join(LG, 'vibing.png'), 480, 'logos/vibing.png')
 shutil.copy(os.path.join(LG, 'c67-dark.svg'), os.path.join(OUT, 'img', 'logos', 'chess67.svg')); M['L_C67'] = 'img/logos/chess67.svg'
 shutil.copy(os.path.join(LG, 'promo-web.mp4'), os.path.join(OUT, 'media', 'promo.mp4')); M['VIDEO'] = 'media/promo.mp4'
