@@ -279,6 +279,10 @@ def latest_study_reference(since=''):
         m = _UNIT_IN_TEXT.search('%s %s' % (n.get('title') or '', n.get('commentary') or ''))
         if m:
             return {'unit': m.group(1).lower(), 'number': int(m.group(2)), 'date': n.get('date')}
+        # the newest study night didn't say where the book got to: an older chapter would be stale
+        # (Lenny sat on "chapter 2" for weeks that way), so say nothing rather than the wrong number
+        if n.get('type') == 'study':
+            return {}
     return {}
 
 
