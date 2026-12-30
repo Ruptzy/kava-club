@@ -3,6 +3,108 @@
  "updated": "2026-12-12",
  "nights": [
   {
+   "date": "2026-12-29",
+   "type": "study",
+   "title": "Chapter 4: the back rank fights back",
+   "title_es": "Capítulo 4: la última fila contraataca",
+   "line": "Chapter 4 done. The back rank isn't only where you get mated. Tonight we used it to parry threats and hit back, and a Tuesday room this hungry to get better is exactly what this club is about.",
+   "line_es": "Capítulo 4 terminado. La última fila no es solo donde te dan mate. Esta noche la usamos para parar amenazas y devolver el golpe, y un martes con tantas ganas de mejorar es exactamente de lo que se trata este club.",
+   "commentary": "Chapter 4 of Mastering Chess Defence: done. 📚🛡️ This one was all about the back rank, and not the way most people learn it. Everyone knows the back rank as a weakness, the mate that catches you when your king has no air. This chapter flipped it: the back rank as a defensive weapon. Rooks and queens that sit home to cover the squares an attack needs, parry the threat before it lands, and then swing out for counterplay. 🔄\nThe room was hungry for it. 🔥 The quiet week between Christmas and New Year's, and still a strong Tuesday turnout, table after table of players who are done getting attacked and ready to make attackers pay. Book open, boards out, questions flying. The thirst for chess knowledge at this club is real.\nThe lesson of the night in one line: defense is not passive. 💡 Find the threat, parry it, then hand your opponent a problem of their own.\nAnd this week, portraits. 📸 Scroll down for the faces of study night: the stare, the grin, the hand on the chin, the moment right before the move.\nNext up: league night three is Sunday 3 January, and study night is back Tuesday 5 January with the next chapter. Happy New Year, everyone! 🎆♟️",
+   "commentary_es": "Capítulo 4 de Mastering Chess Defence: terminado. 📚🛡️ Este fue todo sobre la última fila, y no como la aprende la mayoría. Todos conocen la última fila como una debilidad, el mate que te pilla cuando tu rey no tiene aire. Este capítulo le dio la vuelta: la última fila como arma defensiva. Torres y damas que se quedan en casa para cubrir las casillas que necesita un ataque, paran la amenaza antes de que llegue y luego salen al contrajuego. 🔄\nLa sala tenía hambre de esto. 🔥 La semana tranquila entre Navidad y Año Nuevo, y aun así un martes con buena asistencia, mesa tras mesa de jugadores cansados de que los ataquen y listos para que el atacante lo pague. Libro abierto, tableros listos, preguntas por todas partes. Las ganas de aprender ajedrez en este club son de verdad.\nLa lección de la noche en una línea: defender no es ser pasivo. 💡 Encuentra la amenaza, párala, y luego dale a tu rival un problema propio.\nY esta semana, retratos. 📸 Baja para ver las caras de la noche de estudio: la mirada, la sonrisa, la mano en la barbilla, el momento justo antes de mover.\nLo que viene: la tercera noche de liga es el domingo 3 de enero, y la noche de estudio vuelve el martes 5 de enero con el siguiente capítulo. ¡Feliz Año Nuevo a todos! 🎆♟️",
+   "photo": "img/nights/2026-12-29.jpg",
+   "whole": true,
+   "photo_alt": "Tuesday study night: a player follows along in Mastering Chess Defence, open on the table beside the board, while the players around them think through their own games",
+   "photo_alt_es": "Noche de estudio del martes: alguien sigue el libro Mastering Chess Defence, abierto en la mesa junto al tablero, mientras los jugadores de alrededor piensan sus propias partidas",
+   "gallery": [
+    {
+     "img": "img/nights/2026-12-29-2.jpg",
+     "w": 1600,
+     "h": 1200,
+     "alt": "The long table on the Kava Social patio under purple light, four games running, players leaning in over their boards",
+     "alt_es": "La mesa larga en el patio de Kava Social bajo la luz morada, cuatro partidas en juego, jugadores inclinados sobre sus tableros",
+     "caption": "Table after table, all in on defense.",
+     "caption_es": "Mesa tras mesa, todos metidos en la defensa."
+    },
+    {
+     "img": "img/nights/2026-12-29-3.jpg",
+     "w": 1328,
+     "h": 1600,
+     "alt": "Portrait: a player in glasses and a black jacket studying the board under the tiki roof",
+     "alt_es": "Retrato: alguien con gafas y chaqueta negra estudiando el tablero bajo el techo de tiki",
+     "caption": "Calm. Calculating. Unbothered.",
+     "caption_es": "Tranquilo. Calculando. Sin inmutarse."
+    },
+    {
+     "img": "img/nights/2026-12-29-4.jpg",
+     "w": 1207,
+     "h": 1600,
+     "alt": "Portrait: a player in a hood and beanie, hand to face, smiling at the board",
+     "alt_es": "Retrato: alguien con capucha y gorro, la mano en la cara, sonriéndole al tablero",
+     "caption": "That smile means a tactic is coming.",
+     "caption_es": "Esa sonrisa significa que viene una táctica."
+    },
+    {
+     "img": "img/nights/2026-12-29-5.jpg",
+     "w": 1092,
+     "h": 1600,
+     "alt": "Portrait: a player in a grey hoodie and beanie, arms crossed, grinning off to the side",
+     "alt_es": "Retrato: alguien con sudadera gris y gorro, brazos cruzados, sonriendo hacia un lado",
+     "caption": "Arms crossed. Threat parried.",
+     "caption_es": "Brazos cruzados. Amenaza parada."
+    },
+    {
+     "img": "img/nights/2026-12-29-6.jpg",
+     "w": 1200,
+     "h": 1600,
+     "alt": "Portrait: a player in a camo jacket, hand on chin, weighing the next move",
+     "alt_es": "Retrato: alguien con chaqueta de camuflaje, la mano en la barbilla, pensando la siguiente jugada",
+     "caption": "Every candidate move, checked twice.",
+     "caption_es": "Cada jugada candidata, revisada dos veces."
+    },
+    {
+     "img": "img/nights/2026-12-29-7.jpg",
+     "w": 1200,
+     "h": 1600,
+     "alt": "Portrait: a player in a Giants cap, eyes down on the back rank",
+     "alt_es": "Retrato: alguien con gorra de los Giants, la mirada fija en la última fila",
+     "caption": "Eyes on the back rank.",
+     "caption_es": "La mirada en la última fila."
+    },
+    {
+     "img": "img/nights/2026-12-29-8.jpg",
+     "w": 1383,
+     "h": 1600,
+     "alt": "Portrait: a player in a blue sweater reaching across to make a move, staring straight down the lens",
+     "alt_es": "Retrato: alguien con suéter azul estirándose para mover, mirando directo a la cámara",
+     "caption": "The stare that comes with a counterattack.",
+     "caption_es": "La mirada que viene con un contraataque."
+    },
+    {
+     "img": "img/nights/2026-12-29-9.jpg",
+     "w": 1362,
+     "h": 1600,
+     "alt": "Portrait: a player in glasses grinning and pointing at themself over the board",
+     "alt_es": "Retrato: alguien con gafas sonriendo y señalándose sobre el tablero",
+     "caption": "Defended it. Proud of it.",
+     "caption_es": "Lo defendió. Y con orgullo."
+    }
+   ],
+   "email": {
+    "subject": "🛡️ Chapter 4 done: the back rank fights back",
+    "title": "Chapter 4: the back rank fights back",
+    "preheader": "Study night turned the back rank from a weakness into a weapon, a strong Tuesday turnout, and portraits from the night.",
+    "intro": "Study night finished Chapter 4 of Mastering Chess Defence 📚 and the room was hungry for it, a strong turnout for a Tuesday in holiday week.",
+    "body": [
+     "🛡️ The back rank, flipped: not just where you get mated, but where you parry threats and launch counterplay.",
+     "💡 The lesson in one line: defense is not passive.",
+     "📸 Portraits from study night are up on the recap page.",
+     "📅 League night three is Sunday 3 January, and study night is back Tuesday 5 January with the next chapter.",
+     "🎆 Happy New Year from all of us!"
+    ]
+   },
+   "updated": "2026-12-30"
+  },
+  {
    "date": "2026-12-27",
    "type": "social",
    "title": "Twenty-five on the patio to close out 2026",
