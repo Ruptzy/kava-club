@@ -339,6 +339,11 @@ def photos(es):
 
 
 TEMPLATE =open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
+# the 2026 year in review comes off the home page on 1 January 2027 (the page also hides it in the browser from midnight,
+# and the Tonight workflow strips it from the built pages on its first run that day)
+import datetime as _dt, zoneinfo as _zi
+if _dt.datetime.now(_zi.ZoneInfo('America/New_York')).date() >= _dt.date(2027, 1, 1):
+    TEMPLATE = re.sub(r'<!--recap-->.*?<!--/recap--><script>.*?</script>', '', TEMPLATE, flags=re.S)
 # the sub-pages: English slug -> (Spanish slug, body file)
 PAGES = {
     'code-of-conduct': ('es/codigo-de-conducta', 'conduct.html'),
