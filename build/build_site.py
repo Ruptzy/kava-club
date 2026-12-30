@@ -417,7 +417,7 @@ def build_page(lang):
          "openingHoursSpecification": [
             {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Tuesday"], "opens": "20:00", "closes": "23:59"},
             {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "20:00", "closes": "23:00"}],
-         "sameAs": ["https://www.instagram.com/kavasocialchessclub/", "https://www.facebook.com/KavaSocialChessClub",
+         "sameAs": ["https://www.instagram.com/kavasocialchessclub/", "https://www.facebook.com/KavaSocialChessClub", "https://www.meetup.com/kava-social-chess-club-bradenton/",
                     "https://chess67.com/club/kava-social-chess-club", "https://new.uschess.org/user/132555/affiliates/3151294",
                     "https://ladder.kavasocialchessclub.com/", "https://www.yelp.com/biz/kava-social-chess-club-bradenton"],
          "location": {"@type": "Place", "name": "Kava Social Club", "url": "https://www.thekavasocialclub.com/", "address": addr},
